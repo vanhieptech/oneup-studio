@@ -61,11 +61,11 @@ class VoiceDirectTests(unittest.TestCase):
         self.assertLess(len(out) / sr, 1.2)
 
     def test_json_schema_fields(self):
-        from tts.audio_utils import write_wav_f32, measure_f0_hz, envelope_pcm
+        # Schema-only: measure F0/envelope in-memory — no ffmpeg write_wav I/O.
+        from tts.audio_utils import measure_f0_hz, envelope_pcm
         with tempfile.TemporaryDirectory() as d:
-            wav = Path(d) / "c08v1-b01.wav"
+            jp = Path(d) / "c08v1-b01.json"
             x = (0.2 * np.sin(2 * np.pi * 130 * np.arange(48000) / 48000)).astype(np.float32)
-            write_wav_f32(wav, x, 48000)
             payload = {
                 "duration": round(len(x) / 48000, 3),
                 "envelope": envelope_pcm(x, 48000),
@@ -77,9 +77,10 @@ class VoiceDirectTests(unittest.TestCase):
                 "intra_output_cuts": 0,
                 "units": [{"text": "test", "take": "direct", "sim": 0.91}],
             }
-            jp = wav.with_suffix(".json")
-            json.dump(payload, open(jp, "w"))
-            m = json.load(open(jp))
+            with open(jp, "w", encoding="utf-8") as f:
+                json.dump(payload, f)
+            with open(jp, encoding="utf-8") as f:
+                m = json.load(f)
             for k in ("duration", "envelope", "f0_hz", "engine", "role", "stt", "stt_sim", "intra_output_cuts", "units"):
                 self.assertIn(k, m)
             self.assertEqual(m["engine"], "direct-voice-mastered")

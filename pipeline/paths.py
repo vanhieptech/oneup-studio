@@ -150,7 +150,9 @@ SCRIPTS = ROOT / "pipeline/scripts"; TTS = ROOT / "pipeline/tts"; SKILLS_MIRROR 
 SKILL_LINK_DIRS = (ROOT / ".agents/skills", ROOT / ".claude/skills", ROOT / ".cursor/skills")  # per-agent symlink mirrors of the skill sources (Antigravity, Claude Code, Cursor); Grok reads docs/agents/skills-index.md
 SKILLS_INDEX = DOCS / "agents/skills-index.md"
 # allowed top-level dirs/files (check-assets.py enforces)
-TOP_ALLOWED = {"GUIDE.md", "AGENTS.md", "CLAUDE.md", "GEMINI.md", "INDEX.md", "README.md", "index.json", ".gitignore", "assets", "brand", "channels", "content", "docs", "logs", "media",
+TOP_ALLOWED = {"GUIDE.md", "AGENTS.md", "CLAUDE.md", "GEMINI.md", "INDEX.md", "README.md", "index.json", ".gitignore",
+               "requirements-ci.txt",  # GitHub Actions python-checks (DL-095)
+               "assets", "brand", "channels", "content", "docs", "logs", "media",
                "pipeline", "research", "resources", "rules", "skills", "templates", "tests", "video-engine"}
 SAMPLES = ROOT / "content/samples"; LAB = SAMPLES / "lab"; FOOTAGE = MEDIA / "footage"; EXT_REFS = ROOT / "resources/refs"
 # per-clip standard layout: content/clips/<clip>/{README.md, final/, archive/}; drafts/old versions only in archive/

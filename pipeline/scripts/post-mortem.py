@@ -48,23 +48,45 @@ def _parse_md_metrics(path: Path) -> dict:
                     return raw
         return None
 
-    out["views"] = grab([r"views?\s*[:|]?\s*([\d,.]+)", r"\|\s*([\d,.]+)\s*\|.*view"], float)
+    # Table cells: "| Views | 12345 |" — capture value after label (not the label row).
+    out["views"] = grab([
+        r"\|\s*views?\s*\|\s*([\d,.]+)\s*\|",
+        r"views?\s*[:|]?\s*([\d,.]+)",
+    ], float)
     out["hold_3s_pct"] = grab([
+        r"\|\s*3s\s*hold\s*%?\s*\|\s*([\d.]+)\s*%?\s*\|",
         r"3s\s*hold\s*%?\s*[:|]?\s*([\d.]+)",
         r"giữ chân 3s\s*%?\s*[:|]?\s*([\d.]+)",
         r"hold_3s[^0-9]*([\d.]+)",
     ], float)
-    out["drop_second"] = grab([r"(?:drop|tụt)[^0-9]*(\d+(?:\.\d+)?)\s*s?", r"giây thứ\s*(\d+)"], float)
-    out["saves"] = grab([r"saves?\s*[:|]?\s*([\d,.]+)", r"lưu[^0-9]*([\d,.]+)"], float)
-    out["comments"] = grab([r"comments?\s*[:|]?\s*([\d,.]+)", r"bình luận[^0-9]*([\d,.]+)"], float)
-    # Top comments: lines starting with `- «` or `- "` after a Comments heading
+    out["drop_second"] = grab([
+        r"\|\s*drop\s*giây\s*thứ\s*\|\s*(\d+(?:\.\d+)?)\s*\|",
+        r"tụt\s+ở\s+giây\s+thứ\s*(\d+(?:\.\d+)?)",
+        r"(?:drop|tụt)[^0-9]*(\d+(?:\.\d+)?)\s*s?",
+        r"giây thứ\s*(\d+(?:\.\d+)?)",
+    ], float)
+    out["saves"] = grab([
+        r"\|\s*saves?\s*\|\s*([\d,.]+)\s*\|",
+        r"\|\s*lưu\s*\|\s*([\d,.]+)\s*\|",
+        r"saves?\s*[:|]?\s*([\d,.]+)",
+        r"lưu[^0-9]*([\d,.]+)",
+    ], float)
+    out["comments"] = grab([
+        r"\|\s*comments?\s*\|\s*([\d,.]+)\s*\|",
+        r"\|\s*bình luận\s*\|\s*([\d,.]+)\s*\|",
+        r"comments?\s*[:|]?\s*([\d,.]+)",
+        r"bình luận[^0-9]*([\d,.]+)",
+    ], float)
+    # Top comments: lines starting with `- «` or `- "` after a Comments / Top comments heading
     in_comments = False
     for ln in text.splitlines():
-        if re.search(r"comment|bình luận", ln, re.I) and ("##" in ln or "**" in ln or ln.strip().endswith(":")):
+        if re.search(r"comment|bình luận|top comments", ln, re.I) and (
+            "##" in ln or "**" in ln or ln.strip().endswith(":")
+        ):
             in_comments = True
             continue
         if in_comments:
-            if ln.startswith("#") and "comment" not in ln.lower():
+            if ln.startswith("#") and "comment" not in ln.lower() and "bình luận" not in ln.lower():
                 break
             m = re.match(r"^\s*[-*]\s*[«\"“]?(.+?)[»\"”]?\s*$", ln)
             if m and len(m.group(1)) > 8:
@@ -77,7 +99,7 @@ def _parse_md_metrics(path: Path) -> dict:
         out["arc"] = f"ARC-{m.group(1)}"
     m = re.search(r"clip[- ]?(\d+)", path.stem, re.I)
     if m:
-        out["clip"] = f"clip-{int(m.group(1)):02d}" if False else f"clip-{m.group(1)}"
+        out["clip"] = f"clip-{int(m.group(1)):02d}"
     return out
 
 
@@ -105,11 +127,6 @@ def find_timing(clip: str, timing_arg: str | None) -> Path | None:
     if timing_arg:
         p = Path(timing_arg)
         return p if p.is_file() else None
-    patterns = [
-        P.ROOT / "content/clips" / f"{clip}*/final/timing.json",
-        P.ROOT / "content/archive" / f"{clip}*/final/timing.json",
-    ]
-    # glob via Path
     for base in (P.ROOT / "content/clips", P.ROOT / "content/archive"):
         if not base.is_dir():
             continue
@@ -222,7 +239,7 @@ def main(argv=None) -> int:
     report["pain_bank_appended"] = n
     run_syncs(PUBLISHED, args.dry_run)
 
-    out_path = pub.with_suffix(pub.suffix + ".post-mortem.json") if False else pub.with_name(pub.stem + ".post-mortem.json")
+    out_path = pub.with_name(pub.stem + ".post-mortem.json")
     if not args.dry_run:
         out_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))

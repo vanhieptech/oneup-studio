@@ -1,6 +1,7 @@
 """Offline unit tests for pipeline/tts/audio_utils.py (room tone, F0, L-114)."""
 from pathlib import Path
 import math
+import shutil
 import struct
 import sys
 import tempfile
@@ -11,6 +12,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "pipeline"))
+import paths as P  # noqa: E402
 from tts.audio_utils import (  # noqa: E402
     make_room_tone,
     measure_f0_hz,
@@ -18,6 +20,14 @@ from tts.audio_utils import (  # noqa: E402
     validate_ref_consistency,
     audit_clip_l114,
 )
+
+
+def _ffmpeg_available() -> bool:
+    """True when P.FFMPEG_BIN resolves to a runnable binary (CI installs apt ffmpeg)."""
+    cand = P.FFMPEG_BIN or "ffmpeg"
+    if Path(cand).is_file():
+        return True
+    return shutil.which(cand) is not None or shutil.which("ffmpeg") is not None
 
 
 def _write_tone_wav(path: Path, hz: float, sr: int = 48000, dur: float = 0.6):
@@ -42,6 +52,7 @@ class AudioUtilsTests(unittest.TestCase):
     def test_make_room_tone_zero_duration(self):
         self.assertEqual(len(make_room_tone(0.0)), 0)
 
+    @unittest.skipUnless(_ffmpeg_available(), "ffmpeg required for validate_ref_consistency I/O")
     def test_validate_ref_consistency_detects_semitone_drift(self):
         with tempfile.TemporaryDirectory() as d:
             d = Path(d)
@@ -52,6 +63,7 @@ class AudioUtilsTests(unittest.TestCase):
             self.assertFalse(res["ok"])
             self.assertTrue(res["outliers"])
 
+    @unittest.skipUnless(_ffmpeg_available(), "ffmpeg required for validate_ref_consistency I/O")
     def test_validate_ref_consistency_same_pitch_ok(self):
         with tempfile.TemporaryDirectory() as d:
             d = Path(d)

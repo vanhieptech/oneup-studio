@@ -18,12 +18,20 @@ channel: vanhiep-tech
 - Artifact: 1 checklist 3 bước gắn agent vào PR review tối nay.
 - Visual: overlay ov-hook + ov-d01 (không comic).
 
-## Beats (talking-head markers)
-[00:00 ov-hook] Bạn nghĩ gắn ChatGPT vào VS Code là xong workflow?
-[00:08] Mình cũng từng. Rồi PR vẫn vỡ vì agent không thấy test đỏ.
-[00:18 ov-d01] Ba bước mình giữ: (1) agent chỉ đọc diff đã staged, (2) chạy đúng preflight local, (3) comment theo file — không essay.
-[00:36] Hôm nay thử trên 1 PR nhỏ. Đo: số vòng sửa trước khi xanh CI.
-[00:48 ov-q] Bạn đang kẹt bước nào — comment mình nghe với.
+## Beats (talking-head · format audio-precheck)
+
+<!-- markers: b01@0s ov-hook · b02@8s · b03@18s ov-d01 · b04@36s · b05@48s ov-q -->
+
+1. **[b01]** Bạn nghĩ gắn ChatGPT vào VS Code là xong workflow?
+2. **[b02]** Mình cũng từng. Rồi PR vẫn vỡ vì agent không thấy test đỏ.
+3. **[b03]** Ba bước mình giữ: agent chỉ đọc diff đã staged, chạy đúng preflight local, comment theo file — không essay.
+4. **[b04]** Hôm nay thử trên một PR nhỏ. Đo số vòng sửa trước khi xanh CI.
+5. **[b05]** Bạn đang kẹt bước nào — comment mình nghe với.
+
+## Chờ Hiệp (Gate 0 / Gate 1)
+- Chọn 1 bài daily.dev tươi → khóa Fact (không ship seed này nếu fact lệch).
+- Sửa nhanh giọng dev của Hiệp nếu câu nào không phải cách nói thường ngày.
+- Quay A-roll + thu VO mộc → `make-layer` (ov-hook / ov-d01 / ov-q) → `make-capcut-draft` → export 45–60s.
 
 ## Next (CapCut hybrid)
 1. `make-layer` → ov-hook / ov-d01 / ov-q
