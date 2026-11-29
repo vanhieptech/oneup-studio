@@ -24,6 +24,8 @@ except ImportError:  # pragma: no cover — PyYAML is in the Mac toolchain; fall
     yaml = None
 
 # L-033-safe visual presets (TikTok 1080×1920 comic stage). Cast x in 0.35–0.65 keeps face clear of side UI.
+# Value-First pack: comic storytelling + motion explainer one-liners for storyboard.yaml.
+# background ∈ schema BACKGROUNDS; action/expression ∈ ACTIONS/EXPRESSIONS; props use Remotion `kind`.
 VISUAL_PRESETS = {
     "character_closeup": {
         "background": "paper", "framing": "closeup", "push": 0.14,
@@ -31,29 +33,89 @@ VISUAL_PRESETS = {
         "props": [],
         "stage": {"action": "closeup Hiệp", "react": "nói thẳng"},
     },
+    "hook_slam": {
+        "background": "paper", "framing": "closeup", "push": 0.22,
+        "cast": [{"id": "hiep", "x": 0.5, "facing": "right", "pose": "standing", "action": "reacting", "expression": "surprised", "enter": "pop"}],
+        "props": [],
+        "stage": {"action": "Hook slam zoom", "react": "đập chữ 0–3s"},
+    },
     "desk_phone_buzz": {
-        "background": "paper", "framing": "medium", "push": 0.1,
+        "background": "desk", "framing": "medium", "push": 0.1,
         "cast": [{"id": "hiep", "x": 0.42, "facing": "right", "pose": "standing", "action": "talking", "expression": "focused", "enter": "none"}],
-        "props": [{"id": "phone", "x": 0.62, "y": 0.58, "scale": 0.9}],
+        "props": [{"kind": "phone", "x": 0.62, "y": 0.58, "s": 0.9}],
         "stage": {"action": "Máy trên bàn", "react": "liếc máy"},
+    },
+    "desk_distraction": {
+        "background": "desk", "framing": "medium", "push": 0.12,
+        "cast": [{"id": "hiep", "x": 0.4, "facing": "right", "pose": "standing", "action": "reacting", "expression": "focused", "enter": "none"}],
+        "props": [{"kind": "phone", "x": 0.64, "y": 0.55, "s": 1.0}, {"kind": "tag", "x": 0.7, "y": 0.38, "s": 0.7}],
+        "stage": {"action": "Bàn + thông báo", "react": "mất tập trung"},
+    },
+    "inner_thought_dim": {
+        "background": "ink", "framing": "closeup", "push": 0.1,
+        "cast": [{"id": "hiep", "x": 0.48, "facing": "right", "pose": "standing", "action": "thinking", "expression": "sad", "enter": "none"}],
+        "props": [{"kind": "qmark", "x": 0.62, "y": 0.32, "s": 0.85}],
+        "stage": {"action": "Nội tâm dim", "react": "Vulnerability Dip"},
+    },
+    "aha_spotlight": {
+        "background": "ink", "framing": "medium", "push": 0.16,
+        "cast": [{"id": "hiep", "x": 0.5, "facing": "right", "pose": "standing", "action": "reacting", "expression": "happy", "enter": "none"}],
+        "props": [],
+        "stage": {"action": "Aha spotlight", "react": "lật góc nhìn"},
     },
     "explainer_card": {
         "background": "paper", "framing": "medium", "push": 0.08,
-        "cast": [{"id": "hiep", "x": 0.38, "facing": "right", "pose": "standing", "action": "pointing", "expression": "focused", "enter": "none"}],
-        "props": [{"id": "card", "x": 0.68, "y": 0.45, "scale": 1.0}],
+        "cast": [{"id": "hiep", "x": 0.38, "facing": "right", "pose": "standing", "action": "talking", "expression": "focused", "enter": "none"}],
+        "props": [{"kind": "card", "x": 0.68, "y": 0.45, "s": 1.0}],
         "stage": {"action": "Thẻ bằng chứng", "react": "chỉ số"},
+    },
+    "stat_counter": {
+        "background": "grid", "framing": "medium", "push": 0.1,
+        "cast": [{"id": "hiep", "x": 0.36, "facing": "right", "pose": "standing", "action": "talking", "expression": "focused", "enter": "none"}],
+        "props": [{"kind": "counter", "x": 0.68, "y": 0.42, "s": 1.15}, {"kind": "tag", "x": 0.68, "y": 0.62, "s": 0.55}],
+        "stage": {"action": "Số liệu chạy", "react": "đếm theo lời"},
     },
     "split_compare": {
         "background": "paper", "framing": "wide", "push": 0.06,
         "cast": [{"id": "hiep", "x": 0.5, "facing": "right", "pose": "standing", "action": "talking", "expression": "focused", "enter": "none"}],
-        "props": [],
+        "props": [{"kind": "halves", "x": 0.5, "y": 0.48, "s": 1.0}],
         "stage": {"action": "So sánh 2 khung", "react": "đối chiếu"},
+    },
+    "before_after_split": {
+        "background": "paper", "framing": "wide", "push": 0.08,
+        "cast": [{"id": "hiep", "x": 0.5, "facing": "right", "pose": "standing", "action": "talking", "expression": "focused", "enter": "none"}],
+        "props": [{"kind": "halves", "x": 0.5, "y": 0.48, "s": 1.05}],
+        "stage": {"action": "Before/After", "react": "hai kịch bản"},
+    },
+    "brain_meter": {
+        "background": "grid", "framing": "medium", "push": 0.1,
+        "cast": [{"id": "hiep", "x": 0.38, "facing": "right", "pose": "standing", "action": "talking", "expression": "focused", "enter": "none"}],
+        "props": [{"kind": "bars", "x": 0.68, "y": 0.45, "s": 1.1}],
+        "stage": {"action": "Brain meter", "react": "tải nhận thức"},
+    },
+    "timeline_step": {
+        "background": "paper", "framing": "medium", "push": 0.08,
+        "cast": [{"id": "hiep", "x": 0.36, "facing": "right", "pose": "standing", "action": "talking", "expression": "focused", "enter": "none"}],
+        "props": [{"kind": "strip", "x": 0.68, "y": 0.48, "s": 1.0}],
+        "stage": {"action": "Timeline 3 bước", "react": "hiện theo nhấn"},
+    },
+    "quote_card_earned": {
+        "background": "paper", "framing": "closeup", "push": 0.1,
+        "cast": [{"id": "hiep", "x": 0.42, "facing": "right", "pose": "standing", "action": "talking", "expression": "happy", "enter": "none"}],
+        "props": [{"kind": "card", "x": 0.66, "y": 0.42, "s": 1.05}],
+        "stage": {"action": "Quote earned", "react": "châm ngôn mộc"},
     },
     "cta_peer": {
         "background": "paper", "framing": "closeup", "push": 0.12,
-        "cast": [{"id": "hiep", "x": 0.5, "facing": "right", "pose": "standing", "action": "talking", "expression": "warm", "enter": "none"}],
+        "cast": [{"id": "hiep", "x": 0.5, "facing": "right", "pose": "standing", "action": "talking", "expression": "happy", "enter": "none"}],
         "props": [],
         "stage": {"action": "CTA ngang hàng", "react": "lắng nghe"},
+    },
+    "cta_peer_split": {
+        "background": "paper", "framing": "medium", "push": 0.1,
+        "cast": [{"id": "hiep", "x": 0.4, "facing": "right", "pose": "standing", "action": "talking", "expression": "happy", "enter": "none"}],
+        "props": [{"kind": "words", "x": 0.68, "y": 0.45, "s": 0.95}],
+        "stage": {"action": "CTA + khung hỏi", "react": "mở cửa comment"},
     },
     "default": {
         "background": "paper", "framing": "medium", "push": 0.1,
@@ -213,7 +275,7 @@ def expand_visual(name: str, emotion: str) -> dict:
     expr = {
         "spark": "happy", "teasing": "happy", "happy": "happy",
         "reflective": "sad", "dip": "sad", "sad": "sad", "vulnerable": "sad",
-        "focused": "focused", "warm": "warm", "maxim": "neutral",
+        "focused": "focused", "warm": "happy", "maxim": "neutral",
     }.get(emotion, "neutral")
     for c in preset["cast"]:
         c["expression"] = expr

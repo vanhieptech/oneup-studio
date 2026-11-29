@@ -82,20 +82,21 @@ function getFreePort(): Promise<number> {
   });
 }
 
-export async function renderPlan(plan: VideoPlan, outFile: string, opts: { serveUrl?: string; log?: (s: string) => void; concurrency?: number; crf?: number; scale?: number } = {}) {
+export async function renderPlan(plan: VideoPlan, outFile: string, opts: { serveUrl?: string; log?: (s: string) => void; concurrency?: number; crf?: number; scale?: number; gl?: string } = {}) {
   const log = opts.log ?? console.log;
   const { renderMedia, selectComposition } = await import("@remotion/renderer");
   const serveUrl = opts.serveUrl ?? (await getBundle(log));
   const browserExecutable = findBrowser() ?? null;
   const inputProps = { plan };
   const port = await getFreePort();
-  const composition = await selectComposition({ serveUrl, id: "ComicVideo", inputProps, browserExecutable, port });
+  const chromiumOptions = opts.gl ? { gl: opts.gl as "angle" | "egl" | "swiftshader" | "vulkan" | "angle-egl" } : undefined;
+  const composition = await selectComposition({ serveUrl, id: "ComicVideo", inputProps, browserExecutable, port, chromiumOptions });
   mkdirSync(path.dirname(path.resolve(outFile)), { recursive: true });
   let last = -1;
   const renderPort = await getFreePort();
   await renderMedia({
     serveUrl, composition, inputProps, codec: "h264", crf: opts.crf ?? 18, scale: opts.scale ?? 1, pixelFormat: "yuv420p", muted: !hasAudio(plan), audioCodec: "aac", audioBitrate: "192k",
-    outputLocation: outFile, browserExecutable, concurrency: opts.concurrency ?? null, port: renderPort,
+    outputLocation: outFile, browserExecutable, concurrency: opts.concurrency ?? null, port: renderPort, chromiumOptions,
     onProgress: ({ progress }) => { const p = Math.floor(progress * 10); if (p !== last) { last = p; log(`render ${plan.id}: ${p * 10}%`); } },
   });
   if (!existsSync(outFile) || statSync(outFile).size < 1000) throw new Error(`render finished but ${outFile} is missing or empty`);

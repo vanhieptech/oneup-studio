@@ -4,8 +4,8 @@ date: 2026-11-26
 id: prompts.writer-hi-oneup
 type: prompt
 status: ready
-updated: 2026-11-27
-tags: [prompt, script, writer, hi.oneup, master, two-pass, DL-079]
+updated: 2026-11-29
+tags: [prompt, script, writer, hi.oneup, master, two-pass, DL-079, value-density]
 source: "DL-076…DL-079 (27/11): hợp nhất với docs/research/storytelling-craft-guide.md, skills/make-video/SKILL.md §2, docs/research/craft-brief.md, skills/script-polish/SKILL.md, rules/ACTIVE-CHECKLIST.md §3b và gate0.py."
 ---
 # Master Writer Prompt @hi.oneup (Two-Pass Architecture)
@@ -28,6 +28,11 @@ Bạn viết lời cho một clip TikTok của kênh @hi.oneup (comic chibi Hi�
 - Mẫu lời thoại đã duyệt để học nhạc điệu & khẩu ngữ (không chép câu): [dán hoặc đọc 2 bản trong a-c01…a-c05]
 - Chuyện thật (`story-bank.md`) / thuật ngữ đời thường: [...]
 
+**Value Density (BẮT BUỘC chốt 3 dòng trước khi viết Pha 1 — Gate 0):**
+1. **Reframe (cú tát nhận thức):** Người xem đang tin sai điều gì? (1 câu)
+2. **Takeaway Artifact:** Thứ duy nhất nhớ sau 24h và làm được trong 10 giây tối nay (1 câu)
+3. **Visual–Verbal Counterpoint (rule-61):** Giọng kể cảm xúc/suy nghĩ bên trong; hình hiện sự thật/bằng chứng — lời KHÔNG mô tả lại cái đang vẽ (1 cặp «lời ↔ hình»)
+
 ====================================================================
 PHA 1 — PURE VOICE & STORY PASS (Tìm giọng có hồn trước, chưa nhìn bảng cấm)
 ====================================================================
@@ -42,6 +47,7 @@ PHA 1 — PURE VOICE & STORY PASS (Tìm giọng có hồn trước, chưa nhìn 
 2. **Gate 0.5 — Hook Arena (Luật 3 Giây Rõ Nghĩa):** viết 4 mở đầu khác góc, đọc to chọn Top 1.
    - `b01` ≤ 20–22 âm tiết, **có chủ thể/ngữ khí trò chuyện trực tiếp ngay câu đầu** (*Ngộ ghê ha, Có bao giờ bạn, Đợt mình mới…* — không mở bằng câu châm ngôn cụt chủ ngữ), người lạ nghe 3 giây hiểu ngay nỗi đau của họ. Rõ nghĩa trong 3s thắng việc tránh trùng dạng câu hỏi clip trước.
 3. **Bảng khung mạch + Đường cong Cảm xúc (`Emotional Wave`, `L-107`, `DL-082`) trước khi viết:** mỗi beat 1 câu vai trò theo chuỗi nhân quả *Nhưng / Vì vậy* (không liệt kê *và rồi*) kèm **sắc thái cảm xúc**: `Chạm nhột (b01)` → **`Chùng xuống tự nghi ngờ / Thất vọng nhẹ` (*Vulnerability Dip* — bắt buộc có ở nửa đầu để tạo đồng cảm thật)** → `Tò mò` → `Ngỡ ngàng tỉnh ngộ (Aha Peak)` → `Nhẹ nhõm trút gánh nặng (Catharsis)` → `Ấm áp & Lắng nghe ngang hàng (CTA)`.
+3b. **Mid-Video Bridge (Beat 2→3→5, L-117):** giữa Dip → Evidence → Action, **CẤM** chuyển kiểu học thuật («Một nghiên cứu cho thấy…», «Đi lục thử…», «Theo các nhà khoa học…»). Thay bằng **câu hỏi tự vấn** mọc thẳng từ cảnh beat trước, rồi mới đưa số liệu/bằng chứng như câu trả lời. Giữ căng thẳng chuyện (*Storytelling the Study*), không liệt kê thí nghiệm.
 4. **Viết liền một hơi như gửi tin nhắn thoại 70–80 giây cho bạn thân miền Nam (~200–265 âm tiết):**
    - Bắt chước **nhạc điệu sống động** của các mẫu đã duyệt (`a-c01, a-c03, a-c05`): khẩu ngữ miền Nam tự nhiên (*vô guồng, dẹp luôn, ngửa người ra, nhẹ hẳn cái đầu, hông, nha, hà, lận*), xen **nhịp sóng câu** (câu kể vừa 15–22 chữ có dấu phẩy + câu đập ngắn 6–10 chữ), chọn 1–2 gia vị vừa vặn (lời nội tâm `"..."`, tự giễu nhẹ, hoặc 1–2 từ EN tự nhiên).
    - **Given–New Conceptual Flow (tiếp nối tâm lý ngầm, KHÔNG điệp từ cơ học):** câu sau mọc tự nhiên từ tâm lý/tình huống cuối câu trước; CẤM trò nhại lại cụm cuối câu trước ở đầu câu sau liên tiếp (`không hợp → Hợp hay không`, `còn đó → Công còn đó`); CẤM dán keo từ nối rập khuôn (`Tại / Mà / Vậy / Nghĩa là / Nên / Còn… thì sao`).
@@ -58,8 +64,8 @@ Chỉ sửa đúng từ vi phạm các chốt dưới đây — **tuyệt đối
    - 1 vấn đề · 1 câu hỏi · 1 ví dụ đại chúng · 1 họ ẩn dụ duy nhất (không đẻ ẩn dụ thứ hai đè lên ẩn dụ chính) · dẫn chứng gọn (bỏ cỡ mẫu/số tuần/món phụ khỏi lời đọc, giữ ở bảng Fact-lock) · rào giới hạn ≤ 1 vế ngắn · không chạm bất kỳ từ/số/cơ chế não nào trong cột CẤM của Fact-lock · không dùng cụm chê năng lực (`L-053`: *mình dở / đầu dở / kém*).
    - Số viết bằng **chữ số** (`2010`, `18`, `254`, `8`) trong bản nháp; cách đọc (`say`) để sau khi Hiệp Chốt.
    - Độ dài: 6–8 beat, ~200–265 âm tiết (~65–88s), `b01` ≤ 22, `b01+b02` ≤ 65, không beat nào > 45 âm tiết.
-6. **Tách bảng Beat đầy đủ (chỉ text, chưa render):**
-   - Bảng `Beat | Lời thoại (BẮT BUỘC in **đậm** hoặc {nhấn: …} đúng 1 từ nhấn chính mỗi câu) | Ý hình (rule-60/61: hình diễn gì để lời không kể lại) | Caption EN nháp (≤ 8 từ/chunk)` + mục `## Lời đọc (checker input)` dạng `N. **[bNN]** lời` + mục `## Đọc liền một mạch`.
+6. **Tách bảng Beat đầy đủ (2 cột Gate 1 — Lời | Hình & Motion):**
+   - Bảng `Beat | Lời thoại (BẮT BUỘC in **đậm** hoặc {nhấn: …} đúng 1 từ nhấn chính mỗi câu) | Hình & Motion (rule-60/61 + preset gợi ý: hook_slam / inner_thought_dim / stat_counter / before_after_split / cta_peer_split…) | Caption EN nháp (≤ 8 từ/chunk)` — Hiệp duyệt **chữ + ý thị giác** cùng lúc trước Chốt. + mục `## Lời đọc (checker input)` dạng `N. **[bNN]** lời` + mục `## Đọc liền một mạch` + mục `## Value Density` (3 dòng Reframe / Artifact / Counterpoint).
 7. **Cổng tự kiểm Ngữ nghĩa Tiếng Việt bản địa (4 câu a–d):**
    - (a) Có cụm nào mùi dịch tiếng Anh / từ Bắc trộn Nam («ấy / thế / nhé») / từ sai ngữ cảnh («hụt bữa») không?
    - (b) Ẩn dụ đúng vật lý, đúng chủ ngữ, không trộn 2 ẩn dụ không?

@@ -5,7 +5,7 @@ source: "oneup-studio (soạn trong repo)"
 id: agents
 type: guide
 status: active
-updated: 2026-11-28
+updated: 2026-11-29
 tags: [agents, retrieval, workflow]
 ---
 # AGENTS.md: cách AI làm việc trong repo này
@@ -32,7 +32,7 @@ Khi user nói về `@vanhiep.tech`, CapCut A-roll, layer overlay/cutaway, hoặc
 | Một clip (id `clip-NN`) | đang làm `content/clips/clip-NN-<slug>/`, đã duyệt `content/archive/clip-NN-<slug>/` (luật 66): `final/` + `archive/` |
 | Quy trình một video | `docs/workflow/per-video-pipeline.md` |
 | Nhân vật (Hiệp, Omi) | `brand/characters/` (rig.py, sheets). Comic: `<clip>/comic/spec.json` → `pipeline/comic/render.py` |
-| Video comic có chuyển động | `video-engine/` (README: setup, schema, lệnh `validate/plan/voice/render/frames`). Giọng nhân vật (F5-TTS: Hiệp "F5 · Thái Sơn", Omi "F5 · Mỹ Duyên", giọng mẫu `assets/voice-refs/`): `pipeline/scripts/voice-prosody.py` + `pipeline/tts/f5tts_gen.py` (rule-46, DL-035; giấy phép NC, Hiệp chấp nhận rủi ro). Ghép beat: `pipeline/scripts/join-beats.sh`. Mẫu tổng hợp: `content/samples/sample-full-w5/`. Profile nhân vật: `video-engine/src/characters/profiles/` |
+| Video comic có chuyển động | `video-engine/` (README: setup, schema, lệnh `validate/plan/voice/render/frames`). **Giọng mặc định (DL-092/093, make-video v3):** `voice-vieneu.py` (VieNeu v3 Turbo ONNX + ref `hiep-{spark,dip,clear,warm}`) hoặc `voice-direct.py` (thu mộc; ưu tiên mode philosophy M6/M7). Fallback F5-TTS (Hiệp "F5 · Thái Sơn", Omi "F5 · Mỹ Duyên", NC — DL-035): `voice-prosody.py` + `f5tts_gen.py`. `build-final.py --voice-mode auto\|direct\|vieneu\|f5` (mặc định `vieneu`). Ghép beat: `join-beats.sh`. Mẫu: `content/samples/sample-full-w5/`. Profile: `video-engine/src/characters/profiles/` |
 | Storyboard | `storyboard/spec.json` là nguồn, PNG là kết quả render. Renderer: `pipeline/storyboard/render.py` |
 | Trend | `research/trends/ingest.md` (thư viện sống) + `research/trends/YYYY-MM-DD/` |
 | Quy trình | `pipeline/pipeline.md` |

@@ -109,6 +109,28 @@ class SpecCompileTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             SC.compile_storyboard(sb)
 
+    def test_value_presets_expand_schema_safe(self):
+        """Value-First presets: valid Remotion background/action/expression; cast x in L-033 band."""
+        required = {
+            "hook_slam", "desk_distraction", "inner_thought_dim", "aha_spotlight",
+            "stat_counter", "before_after_split", "brain_meter", "timeline_step",
+            "quote_card_earned", "cta_peer_split",
+        }
+        self.assertTrue(required.issubset(SC.VISUAL_PRESETS.keys()))
+        bgs = {"paper", "ink", "desk", "bed", "grid", "room", "plate"}
+        actions = {"idle", "talking", "thinking", "typing", "walking", "reacting"}
+        exprs = {"neutral", "happy", "sad", "surprised", "confused", "focused", "despair"}
+        for name in required:
+            vis = SC.expand_visual(name, "focused")
+            self.assertIn(vis["background"], bgs, name)
+            for c in vis["cast"]:
+                self.assertIn(c["action"], actions, name)
+                self.assertIn(c["expression"], exprs, name)
+                self.assertGreaterEqual(float(c["x"]), 0.35)
+                self.assertLessEqual(float(c["x"]), 0.65)
+            for pr in vis["props"]:
+                self.assertIn("kind", pr, name)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,4 @@
+# Minimal deps for GitHub Actions python-checks (unittest + check-assets).
+# Local Mac toolchain may have more via ~/oneup-tools; CI only needs these.
+PyYAML>=6.0
+numpy>=1.26

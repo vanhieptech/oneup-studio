@@ -29,7 +29,7 @@ beats:
     emotion: spark
     text: "Ai cũng **bảo**."
     en: Everyone says so.
-    visual: character_closeup
+    visual: hook_slam
     fx: { visual: "Chữ hook đập vào", word: bảo }
     sfx: stamp
 
@@ -38,7 +38,7 @@ beats:
     emotion: spark
     text: "úp **máy** xuống là tập trung."
     en: Face-down means focus.
-    visual: desk_phone_buzz
+    visual: desk_distraction
     fx: { visual: "Máy úp giữa khung", word: máy }
 
   - id: b02
@@ -46,7 +46,7 @@ beats:
     emotion: reflective
     text: "Mình úp rồi mà mắt vẫn **liếc**."
     en: I still glance anyway.
-    visual: character_closeup
+    visual: inner_thought_dim
     fx: { visual: "Mắt liếc sang máy", word: liếc }
 
   - id: b04
@@ -54,15 +54,15 @@ beats:
     emotion: focused
     text: "Nhóm **Ward** năm 2017 làm hai thí nghiệm."
     en: Ward ran two lab tests.
-    visual: explainer_card
-    fx: { visual: "Thẻ Ward 2017", word: Ward }
+    visual: stat_counter
+    fx: { visual: "Số Ward 2017 chạy", word: Ward }
 
   - id: b06
     part: action
     emotion: warm
     text: "Tối nay mình cắm sạc **ngoài phòng**."
     en: Charge it outside tonight.
-    visual: split_compare
+    visual: before_after_split
     fx: { visual: "Bàn trống vs phòng khác", word: ngoài }
 
   - id: b07a
@@ -70,5 +70,5 @@ beats:
     emotion: warm
     text: "Có ai úp máy rồi mắt vẫn **liếc** giống mình hông?"
     en: Anyone still glancing too?
-    visual: cta_peer
+    visual: cta_peer_split
     fx: { visual: "Câu hỏi ngang hàng", word: liếc }

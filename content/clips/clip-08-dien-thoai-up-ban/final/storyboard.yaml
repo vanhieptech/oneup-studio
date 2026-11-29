@@ -4,8 +4,8 @@ theme: DARK
 pillar: 2 Giữ tập trung
 trend: pain-wave-phone-face-down
 mode: default
-voice_engine: f5-tts
-voice_prefix: c08v1
+voice_engine: vieneu
+voice_prefix: c08vn1
 voice_speed: 1.0
 layout: tiktok
 cover:

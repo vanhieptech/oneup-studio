@@ -400,6 +400,8 @@ SFX = {  # in-house synthesized (no third-party license; logged in assets/sfx/SO
     "whoosh-soft": "anoisesrc=d=0.45:c=pink:a=0.32:r=48000,highpass=f=500,lowpass=f=2500,afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.25",   # part change (xfade) ≈ −37 dBFS RMS pre-mix (bandpass made it inaudible, fixed)
     "swish": "anoisesrc=d=0.28:c=white:a=0.07:r=48000,highpass=f=2000,lowpass=f=6000,afade=t=in:d=0.1,afade=t=out:st=0.1:d=0.18",       # scene/section change ≈ −40 dBFS RMS pre-mix
     "ambience": "anoisesrc=d=120:c=brown:a=0.004:r=48000,highpass=f=50,lowpass=f=2200",                                          # continuous bed, replaces bare roomtone
+    # Micro-SFX levels ≈ −18…−22 dB under voice (−14 LUFS); ducking via quieter synthesis (rule-50/51)
+    "whoosh-duck": "anoisesrc=d=0.35:c=pink:a=0.12:r=48000,highpass=f=600,lowpass=f=2400,afade=t=in:d=0.12,afade=t=out:st=0.18:d=0.17,volume=0.55",
 }
 # DL-043: accent SFX for key animation hits (in-house, ≈ −32…−37 dBFS RMS pre-mix → ~12–16 dB under voice)
 SFX.update({
@@ -467,17 +469,37 @@ def main():
         print("preview scenes:", sel, "parts:", [p["id"] for p in spec["parts"]])
     vmode = _voice_mode(spec)
     vpre = spec.get("voice_prefix")
+
+    def _prefix_complete(prefix):
+        """True when every line already has <prefix>-<lkey>.wav/.json (skip regenerating)."""
+        if not prefix:
+            return False
+        for _, sc, l in all_lines(spec):
+            li = sc["lines"].index(l)
+            lkey = sc["id"] + ("abcdef"[li] if len(sc["lines"]) > 1 else "")
+            base = os.path.join(VE, "public/voice", f"{prefix}-{lkey}")
+            if not (os.path.isfile(base + ".wav") and os.path.isfile(base + ".json")):
+                return False
+        return True
+
     # direct/vieneu: generate only when explicitly requested (raw path via VOICE_RAW env for direct)
     if stage in ("voice-phrase", "all", "voice") and vmode == "vieneu" and vpre:
-        sh([sys.executable, os.path.join(REPO, "pipeline/scripts/voice-vieneu.py"),
-            "--spec", specp, "--prefix", vpre])
+        if _prefix_complete(vpre) and stage != "voice-phrase":
+            print(f"voice: reuse complete prefix {vpre} (skip voice-vieneu)", flush=True)
+        else:
+            sh([sys.executable, os.path.join(REPO, "pipeline/scripts/voice-vieneu.py"),
+                "--spec", specp, "--prefix", vpre])
     elif stage in ("voice-phrase", "all", "voice") and vmode == "direct" and vpre:
         raw = os.environ.get("VOICE_RAW") or spec.get("voice_raw")
         if not raw: raise SystemExit("voice-mode=direct needs VOICE_RAW env or spec.voice_raw")
         sh([sys.executable, os.path.join(REPO, "pipeline/scripts/voice-direct.py"),
             "--raw", raw, "--spec", specp, "--prefix", vpre])
     elif stage in ("voice-phrase", "all", "voice") and vmode in ("auto", "f5"):
-        stage_voice_phrase(specp, spec, force=stage == "voice-phrase")
+        # Prefer existing stitched/vieneu/direct beats over launching F5 again (Value-First)
+        if vpre and _prefix_complete(vpre) and stage != "voice-phrase":
+            print(f"voice: reuse complete prefix {vpre} (skip F5 voice-phrase)", flush=True)
+        else:
+            stage_voice_phrase(specp, spec, force=stage == "voice-phrase")
     if stage == "voice-phrase": return
     stage_voice(spec)
     summarize_beat_cache(spec, fdir)
@@ -565,8 +587,12 @@ def main():
                     chunk_concats.append((q, cmp4s, ck))
                 else:
                     rem_todo.append(q)
+        rem_flags = []
+        if draft:
+            # Cold preview speed: more Remotion workers + ANGLE on macOS (Value-First sprint)
+            rem_flags += ["--concurrency", str(max(2, (os.cpu_count() or 4) // 2)), "--gl", "angle"]
         if chunk_jobs:
-            sh(["npx", "tsx", "src/cli.ts", "render", *[cp for cp, _, _ in chunk_jobs], "--out-dir", "out/chunks", "--crf", str(part_crf), "--scale", str(part_scale)], cwd=VE)
+            sh(["npx", "tsx", "src/cli.ts", "render", *[cp for cp, _, _ in chunk_jobs], "--out-dir", "out/chunks", "--crf", str(part_crf), "--scale", str(part_scale), *rem_flags], cwd=VE)
             for _, cm_path, c_ck in chunk_jobs:
                 # Ensure silent chunks (e.g. endcard) carry a silent AAC track so ffmpeg concat streams match 100%
                 has_a = subprocess.run([FFPROBE, "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", cm_path], capture_output=True, text=True).stdout.strip()
@@ -582,7 +608,10 @@ def main():
             sh([FFMPEG, "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", q["mp4"]])
             open(q["mp4"] + ".sha256", "w").write(ck + "\n")
         if rem_todo:
-            sh(["npx", "tsx", "src/cli.ts", "render", *[q["plan"] for q in rem_todo], "--out-dir", "out", "--crf", str(part_crf), "--scale", str(part_scale)], cwd=VE)
+            rem_flags = []
+            if draft:
+                rem_flags += ["--concurrency", str(max(2, (os.cpu_count() or 4) // 2)), "--gl", "angle"]
+            sh(["npx", "tsx", "src/cli.ts", "render", *[q["plan"] for q in rem_todo], "--out-dir", "out", "--crf", str(part_crf), "--scale", str(part_scale), *rem_flags], cwd=VE)
             for q in rem_todo:
                 open(q["mp4"] + ".sha256", "w").write(q["_ck"] + "\n")
         for q in parts:
@@ -627,7 +656,10 @@ def main():
     for q, st in zip(parts, starts):
         trans += [{"at": round(st + t0, 3), "kind": "scene", "sfx": TRANS_SFX["scene"]} for t0 in q.get("scene_starts", [])]
     trans.sort(key=lambda x: x["at"])
-    sfx = [(n, round(a - q["_off"] + st, 3)) for q, st in zip(parts, starts) for n, a in q["sfx"]] + [(t["sfx"], round(t["at"] - SFX_LEAD, 3)) for t in trans] + [("ambience", 0.0)]
+    # Layer 2 bed: prefer real assets/sfx/room-tone.wav (−55 dB-ish) over synthetic ambience (Value-First audio depth)
+    room_tone_src = str(P.SFX / "room-tone.wav")
+    bed_name = "roomtone" if os.path.isfile(room_tone_src) else "ambience"
+    sfx = [(n, round(a - q["_off"] + st, 3)) for q, st in zip(parts, starts) for n, a in q["sfx"]] + [(t["sfx"], round(t["at"] - SFX_LEAD, 3)) for t in trans] + [(bed_name, 0.0)]
     tjd = json.load(open(tj)); tjd["transitions"] = trans; tjd["sfx_mix"] = [{"name": n, "at": a} for n, a in sfx]
     # absolute (clip-time) hits; part offsets shift by xfade, so re-base on assembled starts
     tjd["hits"] = [dict(h, t=round(h["t"] - q["_off"] + st, 3)) for q, st in zip(parts, starts) for h in q.get("hits", [])]
@@ -638,8 +670,13 @@ def main():
         fname = f"{name}-{amb_dur}" if name in ("ambience", "roomtone") else name
         w = os.path.join(tmp, fname + ".wav")
         if not os.path.exists(w):
-            src_flt = re.sub(r"d=\d+", f"d={amb_dur}", SFX[name], count=1) if name in ("ambience", "roomtone") else SFX[name]
-            sh([FFMPEG, "-loglevel", "error", "-y", "-f", "lavfi", "-i", src_flt, "-ac", "1", "-ar", "48000", w])
+            if name == "roomtone" and os.path.isfile(room_tone_src):
+                # Loop/trim real room tone; volume≈−55 dB relative to digital full scale for bed
+                sh([FFMPEG, "-loglevel", "error", "-y", "-stream_loop", "-1", "-i", room_tone_src,
+                    "-t", str(amb_dur), "-af", "aresample=48000,volume=-28dB", "-ac", "1", "-ar", "48000", w])
+            else:
+                src_flt = re.sub(r"d=\d+", f"d={amb_dur}", SFX[name], count=1) if name in ("ambience", "roomtone") else SFX[name]
+                sh([FFMPEG, "-loglevel", "error", "-y", "-f", "lavfi", "-i", src_flt, "-ac", "1", "-ar", "48000", w])
         ins_a = len(parts) + j; af.append(f"[{ins_a}:a]aresample=48000,adelay={int(max(0, at)*1000)}:all=1[s{j}]"); mixl.append(f"[s{j}]")
     sfx_in = [x for (name, _) in sfx for x in ("-i", os.path.join(tmp, (f"{name}-{amb_dur}" if name in ("ambience", "roomtone") else name) + ".wav"))]
     vt = spec.get("voice_track")  # clip-04 v18: the approved voice file itself (sample-exact) replaces the per-line part audio

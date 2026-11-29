@@ -5,7 +5,7 @@
    "id": "agents",
    "type": "guide",
    "status": "active",
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "path": "AGENTS.md",
    "title": "AGENTS.md: cách AI làm việc trong repo này"
   },
@@ -29,7 +29,7 @@
    "id": "sfx-sources",
    "type": "log",
    "status": "living",
-   "updated": "2026-10-12",
+   "updated": "2026-11-29",
    "path": "assets/sfx/SOURCES.md",
    "title": "Nguồn SFX (chỉ dùng CC0 hoặc Mixkit, theo luật 22)"
   },
@@ -112,6 +112,14 @@
    "updated": "2026-11-08",
    "path": "channels/vanhiep-tech/clips/vht-20261107-oauth-control-plane/script.md",
    "title": "vht-20261107-oauth-control-plane"
+  },
+  {
+   "id": "vht-20261129-ai-workflow",
+   "type": "script",
+   "status": "draft",
+   "updated": "2026-11-29",
+   "path": "channels/vanhiep-tech/clips/vht-20261129-dailydev-ai-workflow/script.md",
+   "title": "Script draft — @vanhiep.tech (~50s)"
   },
   {
    "id": "docs-vht-capcut-smoke",
@@ -215,6 +223,22 @@
    "title": "clip-08 trend signals"
   },
   {
+   "id": "clip-08.voice-ab",
+   "type": "note",
+   "status": "ready",
+   "updated": "2026-11-29",
+   "path": "content/clips/clip-08-dien-thoai-up-ban/final/voice-ab-notes.md",
+   "title": "clip-08 voice A/B"
+  },
+  {
+   "id": "clip-09.gate0",
+   "type": "brief",
+   "status": "draft",
+   "updated": "2026-11-29",
+   "path": "content/clips/clip-09-value-first-scaffold/final/gate0-brief.md",
+   "title": "clip-09 — Gate 0 (Value-First)"
+  },
+  {
    "id": "idea-bank",
    "type": "plan",
    "status": "active",
@@ -237,6 +261,14 @@
    "updated": "2026-11-26",
    "path": "content/published/README.md",
    "title": "Published log: clip đã đăng"
+  },
+  {
+   "id": "published.clip-NN",
+   "type": "log",
+   "status": "draft",
+   "updated": "2026-11-29",
+   "path": "content/published/_TEMPLATE.md",
+   "title": "Published — clip-NN"
   },
   {
    "id": "sample.motion-100",
@@ -474,7 +506,7 @@
    "id": "prompts.reviewer-script",
    "type": "prompt",
    "status": "ready",
-   "updated": "2026-11-27",
+   "updated": "2026-11-29",
    "path": "docs/prompts/reviewer-script.md",
    "title": "Prompt reviewer độc lập (Pairwise A/B — Theme/Format-Matched Anchor)"
   },
@@ -482,7 +514,7 @@
    "id": "prompts.writer-hi-oneup",
    "type": "prompt",
    "status": "ready",
-   "updated": "2026-11-27",
+   "updated": "2026-11-29",
    "path": "docs/prompts/writer-hi-oneup.md",
    "title": "Master Writer Prompt @hi.oneup (Two-Pass Architecture)"
   },
@@ -533,6 +565,14 @@
    "updated": "2026-10-15",
    "path": "docs/workflow/per-video-pipeline.md",
    "title": "Quy trình một video, từ ý tưởng tới sẵn sàng đăng"
+  },
+  {
+   "id": "workflow.value-first-hiep-gates",
+   "type": "guide",
+   "status": "ready",
+   "updated": "2026-11-29",
+   "path": "docs/workflow/value-first-hiep-gates.md",
+   "title": "Gate tay Hiệp (agent không làm thay)"
   },
   {
    "id": "decision-log",
@@ -2679,6 +2719,14 @@
    "files": [
     "README.md",
     "archive",
+    "final"
+   ]
+  },
+  {
+   "id": "clip-09",
+   "path": "content/clips/clip-09-value-first-scaffold",
+   "theme": null,
+   "files": [
     "final"
    ]
   }

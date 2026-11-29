@@ -2,7 +2,7 @@
  "_doc": "Giọng mẫu F5/VieNeu (ref + ref_text). voice-phrase-f5.py: spec không có `voice_refs` → thai-son; có `voice_refs` → chọn theo emotion (DL-073). VieNeu clone ưu tiên hiep-spark/dip/clear/warm (thu mộc Hiệp, đồng tông ≤1.0 st, DL-093).",
  "hiep-spark": {
   "wav": "hiep-spark.wav",
-  "ref_text": "Ủa, sao bữa nào tính tập trung làm việc, là ý như rằng tay mình lại chụp cái điện thoại trước?",
+  "ref_text": "Ủa, sao bữa nào tính tập trung làm việc, là y như rằng tay mình lại chụp cái điện thoại trước?",
   "emotion": "spark",
   "f0_hz": 101.3,
   "source": "Hiệp Voice Memos 2026-11-28 → 48 kHz mono, cắt lặng đầu/cuối; F0 median 101.3 Hz (DL-093)"

@@ -26,6 +26,7 @@ tags: [index, retrieval]
 | readme-vanhiep-tech | guide | active | `channels/vanhiep-tech/README.md` | @vanhiep.tech (trong oneup-studio) |
 | channels.vanhiep-tech.brand.frame | doc | ready | `channels/vanhiep-tech/brand/frame.md` | Frame — layer graphics @vanhiep.tech |
 | vht-20261107-oauth-control-plane | script | draft | `channels/vanhiep-tech/clips/vht-20261107-oauth-control-plane/script.md` | vht-20261107-oauth-control-plane |
+| vht-20261129-ai-workflow | script | draft | `channels/vanhiep-tech/clips/vht-20261129-dailydev-ai-workflow/script.md` | Script draft — @vanhiep.tech (~50s) |
 | docs-vht-capcut-smoke | guide | active | `channels/vanhiep-tech/docs/capcut-smoke.md` | CapCut smoke — local Mac + CLI compile |
 | lab-vht-capcut-cli | lab | active | `channels/vanhiep-tech/lab/capcut-cli-notes.md` | lab — capcut-cli / cutout bake-off |
 | skill.make-capcut-draft | skill | active | `channels/vanhiep-tech/skills/make-capcut-draft/SKILL.md` | make-capcut-draft |
@@ -39,9 +40,12 @@ tags: [index, retrieval]
 | clip-08.script-final | script | ready | `content/clips/clip-08-dien-thoai-up-ban/final/script-final.md` | Clip 08 v1: điện thoại úp bàn vẫn ăn sự tập trung |
 | clip-08.script-v2-draft | draft | draft | `content/clips/clip-08-dien-thoai-up-ban/final/script-v2-draft.md` | clip-08 v2 — Top 1 (M3) |
 | clip-08.trend-signals | research | draft | `content/clips/clip-08-dien-thoai-up-ban/final/trend-signals.md` | clip-08 trend signals |
+| clip-08.voice-ab | note | ready | `content/clips/clip-08-dien-thoai-up-ban/final/voice-ab-notes.md` | clip-08 voice A/B |
+| clip-09.gate0 | brief | draft | `content/clips/clip-09-value-first-scaffold/final/gate0-brief.md` | clip-09 — Gate 0 (Value-First) |
 | idea-bank | plan | active | `content/idea-bank.md` | Idea bank |
 | philosophy-bank | resource | active | `content/philosophy-bank.md` | Philosophy bank: Triết lý sống, Niềm vui Nỗi buồn & Lý tưởng (@hi.oneup) |
 | published-log | log | ready | `content/published/README.md` | Published log: clip đã đăng |
+| published.clip-NN | log | draft | `content/published/_TEMPLATE.md` | Published — clip-NN |
 | sample.motion-100 | sample | ready | `content/samples/lab/motion-100/README.md` | Motion 100 |
 | sample-f5 | sample | ready | `content/samples/sample-f5/README.md` | sample-f5 (DL-035): same as sample-natural, voices = F5-TTS |
 | sample-f5n | sample | ready | `content/samples/sample-f5n/README.md` | sample-f5n (DL-039): F5 v5 naturalness markup |
@@ -79,6 +83,7 @@ tags: [index, retrieval]
 | research.scriptwriting-2026-10-15 | research | chờ Hiệp duyệt trước khi viết lại clip-02 | `docs/research/scriptwriting-research-2026-10-15.md` | Nghiên cứu: viết kịch bản video ngắn liền mạch (cho @hi.oneup) |
 | research.storytelling-craft-guide | research | ready | `docs/research/storytelling-craft-guide.md` | Storytelling craft guide (DL-078 · DL-079 · DL-081) |
 | per-video-pipeline | workflow | active | `docs/workflow/per-video-pipeline.md` | Quy trình một video, từ ý tưởng tới sẵn sàng đăng |
+| workflow.value-first-hiep-gates | guide | ready | `docs/workflow/value-first-hiep-gates.md` | Gate tay Hiệp (agent không làm thay) |
 | decision-log | log | living | `logs/decision-log.md` | Nhật ký quyết định: @hi.oneup (luật 33) |
 | logs.dup-scan-2026-10-15 | log | ready | `logs/dup-scan-2026-10-15.md` | Dup scan (chỉ báo, không xoá) |
 | effects-log | log | living | `logs/effects-log.md` | Effects log |
@@ -383,6 +388,7 @@ tags: [index, retrieval]
 | b-donlientay | None | `content/clips/b-donlientay-01` | archive |
 | b-tietkiem | None | `content/clips/b-tietkiem-01-musk-quy-du-phong` | archive |
 | clip-08 | None | `content/clips/clip-08-dien-thoai-up-ban` | README.md, archive, final |
+| clip-09 | None | `content/clips/clip-09-value-first-scaffold` | final |
 
 ## Assets & tools
 | id | path | description |
