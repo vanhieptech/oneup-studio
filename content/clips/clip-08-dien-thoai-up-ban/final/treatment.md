@@ -3,7 +3,7 @@ title: "Treatment hình + âm clip-08 (§2Q, kiểm lại sau render)"
 date: 2026-12-09
 id: clip-08-treatment
 type: treatment
-status: draft
+status: implemented-v2
 source: "oneup-studio · make-video §2Q (DL-096), đo trên render 2026-11-29"
 updated: 2026-12-09
 tags: [clip-08, treatment, craft, dl-096]
@@ -56,3 +56,6 @@ Kiểm: không thẻ nào dựa nét vẽ tay (doodle gate ✓); toàn bộ là 
 1. Làm v2 hình cho b04b, b05, b07a (cache giọng giữ nguyên; chỉ dựng lại hình) hay giữ bản đã render?
 2. Nếu làm: dời `rise`/`ding` như §5.
 3. Hai swish lệch ~6 f (54,48 s, 64,32 s): để mình kiểm bằng stem SFX riêng trước khi sửa.
+
+## 7. Đã dựng v2 (2026-12-10, DL-097)
+Thực hiện theo Hiệp «Yes, build v2». Khác treatment: b07a dùng callback máy úp (không dùng pull-back); b04b/b05 dùng hai cột + chồng thẻ thay cho slider (cùng ý «so sánh cùng bố cục»); `phone8` thêm mũi tên liếc thay cho cử động mắt vì rig chưa có hành động nhìn. Dữ liệu chồng thẻ là minh họa, không có số. Dữ liệu sửa: `final/v2-edits.json`.

@@ -90,7 +90,7 @@ export const SceneSchema = z.object({
   narration: z.object({ text: nonEmpty, start: seconds.default(0), end: seconds.optional() }).optional(),
   sfx: z.array(z.object({ name: nonEmpty, at: seconds })).default([]),
   /** DL-056 comic props (laptop/phone/calendar/cloud/sign/words/vignette), see composition/Props.tsx */
-  props: z.array(z.object({ kind: z.enum(["laptop", "phone", "calendar", "cloud", "sign", "vignette", "words", "pile", "bundles", "bundle", "clock", "dusty", "book", "sheet", "pen", "window", "table", "tome", "paper", "card", "icon", "stack", "deck", "papers", "bars", "halves", "tag", "endcard", "plate", "counter", "biobook", "textbooks", "hourglass", "punnett", "qmark", "tearpad", "lamp", "wallclock", "ttframe", "rope", "exam", "groups3", "strip", "ring", "moondot"]) }).passthrough()).default([]),
+  props: z.array(z.object({ kind: z.enum(["laptop", "phone", "calendar", "cloud", "sign", "vignette", "words", "pile", "bundles", "bundle", "clock", "dusty", "book", "sheet", "pen", "window", "table", "tome", "paper", "card", "icon", "stack", "deck", "papers", "bars", "halves", "tag", "endcard", "plate", "counter", "biobook", "textbooks", "hourglass", "punnett", "qmark", "tearpad", "lamp", "wallclock", "ttframe", "rope", "exam", "groups3", "strip", "ring", "moondot", "phone8", "exp8", "door8"]) }).passthrough()).default([]),
   /** Doodle draw-on marks (anidoodle, Apache-2.0; src/composition/doodle/). Design px, 1080-wide. */
   doodles: z.array(z.object({
     kind: z.enum(DOODLE_KINDS), x: z.number().finite(), y: z.number().finite(),

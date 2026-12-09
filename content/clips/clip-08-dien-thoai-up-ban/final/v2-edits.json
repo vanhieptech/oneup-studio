@@ -1,0 +1,256 @@
+{
+  "_note": "clip-08 v2 (DL-097): per-scene overrides applied to spec.json by apply-v2.py. Prop times are seconds from the first line start (build-final shifts them). Positions are design px (1080 wide).",
+  "b01mid": {
+    "framing": "medium",
+    "cast_x": 0.3,
+    "background": "paper",
+    "props": [
+      {
+        "kind": "phone8",
+        "x": 800,
+        "y": 1320,
+        "s": 0.85,
+        "at": 0.28
+      }
+    ],
+    "sfx": [
+      {
+        "name": "stamp",
+        "atLine": 0,
+        "offset": 0.5,
+        "word": "máy"
+      }
+    ]
+  },
+  "b01a": {
+    "cast_x": 0.3,
+    "framing": "medium",
+    "props": [
+      {
+        "kind": "phone8",
+        "x": 800,
+        "y": 1000,
+        "s": 0.62,
+        "at": -9,
+        "glanceAt": [
+          1.15
+        ]
+      }
+    ]
+  },
+  "b02": {
+    "cast_x": 0.3,
+    "props": [
+      {
+        "kind": "phone8",
+        "x": 800,
+        "y": 1000,
+        "s": 0.62,
+        "at": -9,
+        "glanceAt": [
+          0.95,
+          2.0,
+          3.0
+        ]
+      }
+    ],
+    "sfx": [
+      {
+        "name": "tick",
+        "atLine": 0,
+        "offset": 0.95,
+        "word": "lia"
+      },
+      {
+        "name": "click",
+        "atLine": 0,
+        "offset": 2.0,
+        "word": "vài"
+      },
+      {
+        "name": "tick",
+        "atLine": 0,
+        "offset": 3.0,
+        "word": "rung"
+      }
+    ]
+  },
+  "b02a": {
+    "cast_x": 0.3,
+    "props": [
+      {
+        "kind": "phone8",
+        "x": 800,
+        "y": 1000,
+        "s": 0.62,
+        "at": -9
+      }
+    ]
+  },
+  "b03": {
+    "cast_x": 0.3,
+    "props": [
+      {
+        "kind": "phone8",
+        "x": 800,
+        "y": 1000,
+        "s": 0.62,
+        "at": -9
+      }
+    ]
+  },
+  "b04b": {
+    "tail": 1.3,
+    "props": [
+      {
+        "kind": "exp8",
+        "x": 770,
+        "y": 1090,
+        "s": 0.88,
+        "at": 0.0,
+        "roomAt": 1.9,
+        "growAt": 0.45,
+        "growBAt": 2.2
+      }
+    ],
+    "sfx": [
+      {
+        "name": "pop",
+        "atLine": 0,
+        "offset": 1.9,
+        "word": "phòng"
+      }
+    ]
+  },
+  "b05": {
+    "tail": 0.8,
+    "props": [
+      {
+        "kind": "exp8",
+        "x": 770,
+        "y": 1090,
+        "s": 0.88,
+        "at": -9,
+        "roomAt": -9,
+        "growAt": -9,
+        "switchAt": 0.9,
+        "fixAt": 2.45
+      }
+    ],
+    "sfx": [
+      {
+        "name": "rise",
+        "atLine": 0,
+        "offset": 1.8,
+        "word": "tắt"
+      },
+      {
+        "name": "ding",
+        "atLine": 0,
+        "offset": 2.45,
+        "word": "Chỗ"
+      }
+    ]
+  },
+  "b05a": {
+    "cast_x": 0.3,
+    "props": [
+      {
+        "kind": "phone8",
+        "x": 800,
+        "y": 1000,
+        "s": 0.62,
+        "at": -9,
+        "glanceAt": [
+          3.3
+        ]
+      }
+    ]
+  },
+  "b06a": {
+    "cast_x": 0.3,
+    "tail": 1.0,
+    "props": [
+      {
+        "kind": "phone8",
+        "x": 800,
+        "y": 1000,
+        "s": 0.62,
+        "at": -9,
+        "liftAt": 0.7,
+        "fadeAt": 1.6,
+        "mv": [
+          [
+            0,
+            800,
+            1000
+          ],
+          [
+            0.9,
+            800,
+            1000
+          ],
+          [
+            1.7,
+            930,
+            1180
+          ]
+        ]
+      },
+      {
+        "kind": "door8",
+        "x": 935,
+        "y": 1247,
+        "s": 0.55,
+        "at": 1.1,
+        "phoneAt": 1.7,
+        "plugAt": 2.2
+      }
+    ],
+    "sfx": [
+      {
+        "name": "click",
+        "atLine": 0,
+        "offset": 2.2,
+        "word": "sạc"
+      }
+    ]
+  },
+  "b06b": {
+    "cast_x": 0.3,
+    "props": [
+      {
+        "kind": "door8",
+        "x": 935,
+        "y": 1247,
+        "s": 0.55,
+        "at": -9,
+        "phoneAt": -9,
+        "plugAt": -9
+      }
+    ]
+  },
+  "b07a": {
+    "cast_x": 0.3,
+    "props": [
+      {
+        "kind": "phone8",
+        "x": 800,
+        "y": 1320,
+        "s": 0.85,
+        "at": 0.45,
+        "glanceAt": [
+          1.75
+        ]
+      }
+    ],
+    "sfx": [
+      {
+        "name": "stamp",
+        "atLine": 0,
+        "offset": 0.7,
+        "word": "úp"
+      }
+    ]
+  }
+}

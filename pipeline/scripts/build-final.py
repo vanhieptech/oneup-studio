@@ -317,7 +317,7 @@ def remotion_plan(spec, part):
             segs.append({"text": l["en"], "start": 0.0 if (si == 0 and li == 0 and part is spec["parts"][0]) else round(st + c0, 3), "end": round(st + c1, 3), "highlight": l.get("hl", [])})  # rule-55/L-021: caption on frame 0
             timing.append({"beat": sc["beat"], "scene": sc["id"], "speaker": l["speaker"], "say": spoken(l), "en": l["en"], "emotion": l["emotion"], "key": l["_key"], "local": st, "dur": l["_dur"]})
             t = en + ((0.08 if hook else pc.get("gap", 0.2)) if li < len(sc["lines"]) - 1 and not ex else 0)  # clip-04 v14b: pacing.gap
-        dur = round(t + (0 if ex else 0.06 if hook else pc.get("tail", 0.45)), 3)
+        dur = round(t + (0 if ex else 0.06 if hook else sc.get("tail", pc.get("tail", 0.45))), 3)
         dlg[-1]["end"] = min(dlg[-1]["end"], dur); segs[-1]["end"] = min(segs[-1]["end"], round(dur - 0.05, 3))
         for i in range(len(segs) - 1): segs[i]["end"] = min(segs[i]["end"], segs[i + 1]["start"])
         scene = {"id": sc["id"], "beat": sc["beat"], "duration": dur, "background": {"kind": sc["background"]},
@@ -327,7 +327,7 @@ def remotion_plan(spec, part):
                  "sfx": [{"name": x["name"], "at": round(max(0, dlg[x["atLine"]]["start"] + x.get("offset", 0)), 3)} for x in sc.get("sfx", [])]}
         if sc.get("props"):  # DL-056: prop times are relative to the first line start
             b0 = dlg[0]["start"]; sh = lambda v: round(v + b0, 3)
-            scene["props"] = [{**p_, **{k: (sh(p_[k]) if not isinstance(p_[k], list) else [sh(v) for v in p_[k]]) for k in ("at", "until", "tearAt", "dropAt") if k in p_}} for p_ in sc["props"]]
+            scene["props"] = [{**p_, **{k: (sh(p_[k]) if not isinstance(p_[k], list) else [sh(v) for v in p_[k]]) for k in ("at", "until", "tearAt", "dropAt", "roomAt", "growAt", "switchAt", "fixAt", "phoneAt", "plugAt", "liftAt", "fadeAt", "glanceAt") if k in p_}, **({"mv": [[sh(r[0]), *r[1:]] for r in p_["mv"]]} if p_.get("mv") else {})} for p_ in sc["props"]]
         if sc.get("narration"): scene["narration"] = {"text": sc["narration"], "start": 0.0 if (si == 0 and part is spec["parts"][0]) else 0.05}  # rule-55: hook text on frame 0
         scenes.append(scene)
     ec = spec.get("endcard")

@@ -8,7 +8,7 @@ import { V18_KINDS, V18_ABS } from "./PropsV18";
 export type PropCue = {
   kind: "laptop" | "phone" | "calendar" | "cloud" | "sign" | "vignette" | "words" | "pile" | "bundles" | "bundle" | "clock" | "dusty" | "book" | "sheet" | "pen"
     | "window" | "table" | "tome" | "paper" | "card" | "icon" | "stack" | "deck" | "papers" | "bars" | "halves" | "tag" | "endcard" | "plate" | "counter"
-    | "biobook" | "textbooks" | "hourglass" | "punnett" | "qmark" | "tearpad" | "lamp" | "wallclock" | "ttframe" | "rope" | "exam" | "groups3" | "strip" | "ring" | "moondot";
+    | "biobook" | "textbooks" | "hourglass" | "punnett" | "qmark" | "tearpad" | "lamp" | "wallclock" | "ttframe" | "rope" | "exam" | "groups3" | "strip" | "ring" | "moondot" | "phone8" | "exp8" | "door8";
   [extra: string]: unknown;
   keys?: [number, number, number][]; len?: number;
   count?: number;

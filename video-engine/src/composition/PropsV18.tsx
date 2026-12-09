@@ -2,6 +2,7 @@ import React from "react";
 import { BRAND } from "./theme";
 import { springAt, hash01 } from "../animation/timing";
 import { C05_KINDS, C05_ABS } from "./PropsC05";
+import { C08_KINDS, C08_ABS } from "./PropsC08";
 
 /** clip-04 v18 props (L-050: meaning by objects, no text inside images). Scene seconds, design px (1080 wide).
  *  Icons: Phosphor Icons core 2.1.1 (MIT, https://github.com/phosphor-icons/core), paths inlined. */
@@ -251,6 +252,6 @@ const Halves: React.FC<{ p: P; t: number }> = ({ p }) => {
   </g>;
 };
 
-export const V18_KINDS: Record<string, React.FC<{ p: P; t: number }>> = { ...C05_KINDS, window: Window, table: Table, tome: Tome, paper: Paper, card: Card, icon: IconProp, stack: Stack, deck: Deck, papers: Papers, bars: Bars, halves: Halves };
+export const V18_KINDS: Record<string, React.FC<{ p: P; t: number }>> = { ...C05_KINDS, ...C08_KINDS, window: Window, table: Table, tome: Tome, paper: Paper, card: Card, icon: IconProp, stack: Stack, deck: Deck, papers: Papers, bars: Bars, halves: Halves };
 /** absolute-coordinate props (ignore x/y translate) */
-export const V18_ABS = new Set(["window", "table", "halves", ...C05_ABS]);
+export const V18_ABS = new Set(["window", "table", "halves", ...C05_ABS, ...C08_ABS]);

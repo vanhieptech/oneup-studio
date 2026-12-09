@@ -117,7 +117,7 @@
     "kind": "paper"
    },
    "camera": {
-    "framing": "closeup",
+    "framing": "medium",
     "push": 0.14
    },
    "transition": {
@@ -127,7 +127,7 @@
    "characters": [
     {
      "characterId": "hiep",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "standing",
      "action": "talking",
      "expression": "happy",
@@ -209,8 +209,17 @@
    },
    "sfx": [
     {
-     "name": "click",
-     "at": 0.02
+     "name": "stamp",
+     "at": 0.52
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone8",
+     "x": 800,
+     "y": 1320,
+     "s": 0.85,
+     "at": 0.3
     }
    ]
   },
@@ -222,7 +231,7 @@
     "kind": "desk"
    },
    "camera": {
-    "framing": "closeup",
+    "framing": "medium",
     "push": 0.12
    },
    "transition": {
@@ -232,7 +241,7 @@
    "characters": [
     {
      "characterId": "hiep",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "sitting",
      "action": "talking",
      "expression": "sad",
@@ -340,6 +349,18 @@
      "name": "click",
      "at": 0.02
     }
+   ],
+   "props": [
+    {
+     "kind": "phone8",
+     "x": 800,
+     "y": 1000,
+     "s": 0.62,
+     "at": -8.98,
+     "glanceAt": [
+      1.17
+     ]
+    }
    ]
   },
   {
@@ -360,7 +381,7 @@
    "characters": [
     {
      "characterId": "hiep",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "sitting",
      "action": "talking",
      "expression": "sad",
@@ -529,7 +550,29 @@
    "sfx": [
     {
      "name": "tick",
-     "at": 0.45
+     "at": 1.4
+    },
+    {
+     "name": "click",
+     "at": 2.45
+    },
+    {
+     "name": "tick",
+     "at": 3.45
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone8",
+     "x": 800,
+     "y": 1000,
+     "s": 0.62,
+     "at": -8.55,
+     "glanceAt": [
+      1.4,
+      2.45,
+      3.45
+     ]
     }
    ]
   },
@@ -551,7 +594,7 @@
    "characters": [
     {
      "characterId": "hiep",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "sitting",
      "action": "talking",
      "expression": "sad",
@@ -660,6 +703,15 @@
     {
      "name": "whoosh-soft",
      "at": 0.15
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone8",
+     "x": 800,
+     "y": 1000,
+     "s": 0.62,
+     "at": -8.85
     }
    ]
   },
@@ -842,7 +894,7 @@
    "characters": [
     {
      "characterId": "hiep",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "sitting",
      "action": "talking",
      "expression": "confused",
@@ -959,6 +1011,15 @@
     {
      "name": "tick",
      "at": 0.45
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone8",
+     "x": 800,
+     "y": 1000,
+     "s": 0.62,
+     "at": -8.55
     }
    ]
   },
@@ -1496,7 +1557,7 @@
   {
    "id": "b04b",
    "beat": "clip-08.b04",
-   "duration": 3.42,
+   "duration": 4.47,
    "background": {
     "kind": "grid"
    },
@@ -1645,23 +1706,27 @@
    },
    "sfx": [
     {
-     "name": "rise",
-     "at": 0.4
+     "name": "pop",
+     "at": 2.05
     }
    ],
    "props": [
     {
-     "kind": "bars",
-     "x": 840,
-     "y": 1140,
-     "scale": 0.62
+     "kind": "exp8",
+     "x": 770,
+     "y": 1090,
+     "s": 0.88,
+     "at": 0.15,
+     "roomAt": 2.05,
+     "growAt": 0.6,
+     "growBAt": 2.2
     }
    ]
   },
   {
    "id": "b05",
    "beat": "clip-08.b05",
-   "duration": 5.46,
+   "duration": 6.01,
    "background": {
     "kind": "grid"
    },
@@ -1871,8 +1936,25 @@
    },
    "sfx": [
     {
+     "name": "rise",
+     "at": 1.95
+    },
+    {
      "name": "ding",
-     "at": 0.15
+     "at": 2.6
+    }
+   ],
+   "props": [
+    {
+     "kind": "exp8",
+     "x": 770,
+     "y": 1090,
+     "s": 0.88,
+     "at": -8.85,
+     "roomAt": -8.85,
+     "growAt": -8.85,
+     "switchAt": 1.05,
+     "fixAt": 2.6
     }
    ]
   },
@@ -1894,7 +1976,7 @@
    "characters": [
     {
      "characterId": "hiep",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "sitting",
      "action": "talking",
      "expression": "focused",
@@ -2066,6 +2148,18 @@
      "name": "tick",
      "at": 0.45
     }
+   ],
+   "props": [
+    {
+     "kind": "phone8",
+     "x": 800,
+     "y": 1000,
+     "s": 0.62,
+     "at": -8.55,
+     "glanceAt": [
+      3.75
+     ]
+    }
    ]
   },
   {
@@ -2195,7 +2289,7 @@
   {
    "id": "b06a",
    "beat": "clip-08.b06",
-   "duration": 5.3,
+   "duration": 6.05,
    "background": {
     "kind": "desk"
    },
@@ -2210,7 +2304,7 @@
    "characters": [
     {
      "characterId": "hiep",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "sitting",
      "action": "talking",
      "expression": "focused",
@@ -2400,8 +2494,45 @@
    },
    "sfx": [
     {
-     "name": "ding",
-     "at": 0.15
+     "name": "click",
+     "at": 2.35
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone8",
+     "x": 800,
+     "y": 1000,
+     "s": 0.62,
+     "at": -8.85,
+     "liftAt": 0.85,
+     "fadeAt": 1.75,
+     "mv": [
+      [
+       0.15,
+       800,
+       1000
+      ],
+      [
+       1.05,
+       800,
+       1000
+      ],
+      [
+       1.85,
+       930,
+       1180
+      ]
+     ]
+    },
+    {
+     "kind": "door8",
+     "x": 935,
+     "y": 1247,
+     "s": 0.55,
+     "at": 1.25,
+     "phoneAt": 1.85,
+     "plugAt": 2.35
     }
    ]
   },
@@ -2423,7 +2554,7 @@
    "characters": [
     {
      "characterId": "hiep",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "sitting",
      "action": "talking",
      "expression": "happy",
@@ -2522,6 +2653,17 @@
     {
      "name": "tick",
      "at": 0.15
+    }
+   ],
+   "props": [
+    {
+     "kind": "door8",
+     "x": 935,
+     "y": 1247,
+     "s": 0.55,
+     "at": -8.85,
+     "phoneAt": -8.85,
+     "plugAt": -8.85
     }
    ]
   },
@@ -2691,7 +2833,7 @@
    "characters": [
     {
      "characterId": "hiep",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "standing",
      "action": "talking",
      "expression": "confused",
@@ -2802,8 +2944,20 @@
    },
    "sfx": [
     {
-     "name": "pop",
-     "at": 0.15
+     "name": "stamp",
+     "at": 0.85
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone8",
+     "x": 800,
+     "y": 1320,
+     "s": 0.85,
+     "at": 0.6,
+     "glanceAt": [
+      1.9
+     ]
     }
    ]
   },

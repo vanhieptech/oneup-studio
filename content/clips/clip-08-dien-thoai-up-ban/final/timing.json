@@ -1,21 +1,21 @@
 {
- "total": 67.597,
+ "total": 69.944,
  "parts": [
   {
    "id": "A",
    "engine": "remotion",
    "plan": "content/clips/clip-08-dien-thoai-up-ban/final/plan-A.voiced.json",
-   "dur": 67.44,
+   "dur": 69.79,
    "mp4": "video-engine/out/clip-08-final-A.mp4",
    "fx": "fade",
    "scene_starts": [
     4.48,
     15.4,
     24.36,
-    34.12,
-    44.48,
-    54.599999999999994,
-    64.44
+    35.17,
+    46.08,
+    56.949999999999996,
+    66.78999999999999
    ],
    "_off": 0.0
   }
@@ -163,7 +163,7 @@
    "key": "c08vn1-b05",
    "local": 0.15,
    "dur": 5.06,
-   "t": 34.27
+   "t": 35.32
   },
   {
    "beat": "clip-08.b05",
@@ -175,7 +175,7 @@
    "key": "c08vn1-b05a",
    "local": 0.45,
    "dur": 4.2,
-   "t": 40.03
+   "t": 41.63
   },
   {
    "beat": "clip-08.b06",
@@ -187,7 +187,7 @@
    "key": "c08vn1-b06",
    "local": 0.45,
    "dur": 1.92,
-   "t": 44.93
+   "t": 46.53
   },
   {
    "beat": "clip-08.b06",
@@ -199,7 +199,7 @@
    "key": "c08vn1-b06a",
    "local": 0.15,
    "dur": 4.9,
-   "t": 47.25
+   "t": 48.85
   },
   {
    "beat": "clip-08.b06",
@@ -211,7 +211,7 @@
    "key": "c08vn1-b06b",
    "local": 0.15,
    "dur": 1.8,
-   "t": 52.55
+   "t": 54.9
   },
   {
    "beat": "clip-08.b07",
@@ -223,7 +223,7 @@
    "key": "c08vn1-b07",
    "local": 0.45,
    "dur": 2.72,
-   "t": 55.05
+   "t": 57.4
   },
   {
    "beat": "clip-08.b07",
@@ -235,7 +235,7 @@
    "key": "c08vn1-b07a",
    "local": 0.15,
    "dur": 2.24,
-   "t": 58.17
+   "t": 60.52
   },
   {
    "beat": "clip-08.b07",
@@ -247,7 +247,7 @@
    "key": "c08vn1-b07b",
    "local": 0.15,
    "dur": 3.38,
-   "t": 60.81
+   "t": 63.16
   }
  ],
  "transitions": [
@@ -267,22 +267,22 @@
    "sfx": "swish"
   },
   {
-   "at": 34.12,
+   "at": 35.17,
    "kind": "scene",
    "sfx": "swish"
   },
   {
-   "at": 44.48,
+   "at": 46.08,
    "kind": "scene",
    "sfx": "swish"
   },
   {
-   "at": 54.6,
+   "at": 56.95,
    "kind": "scene",
    "sfx": "swish"
   },
   {
-   "at": 64.44,
+   "at": 66.79,
    "kind": "scene",
    "sfx": "swish"
   }
@@ -293,8 +293,8 @@
    "at": 0.12
   },
   {
-   "name": "click",
-   "at": 0.98
+   "name": "stamp",
+   "at": 1.48
   },
   {
    "name": "click",
@@ -302,7 +302,15 @@
   },
   {
    "name": "tick",
-   "at": 4.93
+   "at": 5.88
+  },
+  {
+   "name": "click",
+   "at": 6.93
+  },
+  {
+   "name": "tick",
+   "at": 7.93
   },
   {
    "name": "whoosh-soft",
@@ -329,40 +337,44 @@
    "at": 27.59
   },
   {
+   "name": "pop",
+   "at": 32.75
+  },
+  {
    "name": "rise",
-   "at": 31.1
+   "at": 37.12
   },
   {
    "name": "ding",
-   "at": 34.27
+   "at": 37.77
   },
   {
    "name": "tick",
-   "at": 40.03
+   "at": 41.63
   },
   {
    "name": "pop",
-   "at": 44.93
+   "at": 46.53
   },
   {
-   "name": "ding",
-   "at": 47.25
-  },
-  {
-   "name": "tick",
-   "at": 52.55
+   "name": "click",
+   "at": 51.05
   },
   {
    "name": "tick",
-   "at": 55.05
+   "at": 54.9
   },
   {
-   "name": "pop",
-   "at": 58.17
+   "name": "tick",
+   "at": 57.4
+  },
+  {
+   "name": "stamp",
+   "at": 61.22
   },
   {
    "name": "ding",
-   "at": 60.81
+   "at": 63.16
   },
   {
    "name": "swish",
@@ -378,19 +390,19 @@
   },
   {
    "name": "swish",
-   "at": 34.0
+   "at": 35.05
   },
   {
    "name": "swish",
-   "at": 44.36
+   "at": 45.96
   },
   {
    "name": "swish",
-   "at": 54.48
+   "at": 56.83
   },
   {
    "name": "swish",
-   "at": 64.32
+   "at": 66.67
   },
   {
    "name": "ambience",
