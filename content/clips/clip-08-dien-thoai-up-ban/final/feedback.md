@@ -23,3 +23,6 @@ Mỗi góp ý một dòng, ghi trước khi sửa (make-video §8). Reviewer §4
 | 2026-11-28 14:55 | Gate 1 | «B04 đọc k hiểu» | b04 tách 3 câu ngắn; neo «máy nằm trước mặt»; chủ ngữ «người ta nhớ bài» |
 | 2026-11-28 15:00 | Gate 1 | «chốt tóp 1» | Khóa Top 1 M3 → `script-final.md` + `spec.json` (hash 86291b8033de, DL-091) |
 | 2026-11-28 17:20 | post-Chốt | «(máy) rule-64/55 — agent thêm comment + tách b01» | Tách b01 ≤6 từ; CTA thêm comment kể; hash mới |
+
+## 2026-12-10 Gate 2 v2
+Hiệp: «Approve v2» (DL-097). Chưa có gói đăng (post.md, cover, checklist) nên chưa chuyển archive (rule-66).
