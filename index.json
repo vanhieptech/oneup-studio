@@ -175,6 +175,14 @@
    "title": "Clip 08 — Điện thoại úp bàn"
   },
   {
+   "id": "clip-08-craft-review",
+   "type": "review",
+   "status": "draft",
+   "updated": "2026-12-09",
+   "path": "content/clips/clip-08-dien-thoai-up-ban/final/craft-review.md",
+   "title": "Craft review clip-08"
+  },
+  {
    "id": "clip-08.fact-lock",
    "type": "research",
    "status": "locked",
@@ -213,6 +221,14 @@
    "updated": "2026-11-28",
    "path": "content/clips/clip-08-dien-thoai-up-ban/final/script-v2-draft.md",
    "title": "clip-08 v2 — Top 1 (M3)"
+  },
+  {
+   "id": "clip-08-treatment",
+   "type": "treatment",
+   "status": "draft",
+   "updated": "2026-12-09",
+   "path": "content/clips/clip-08-dien-thoai-up-ban/final/treatment.md",
+   "title": "Treatment clip-08 «Điện thoại úp bàn»"
   },
   {
    "id": "clip-08.trend-signals",

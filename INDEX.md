@@ -34,11 +34,13 @@ tags: [index, retrieval]
 | skill.shorts-cutter | skill | active | `channels/vanhiep-tech/skills/shorts-cutter/SKILL.md` | shorts-cutter |
 | template-vht-script-short | template | draft | `channels/vanhiep-tech/templates/script-short.md` | Script short (45–90s) — `vht-YYYYMMDD-<slug>` |
 | clip-08-dien-thoai-up-ban | clip | draft | `content/clips/clip-08-dien-thoai-up-ban/README.md` | Clip 08 — Điện thoại úp bàn |
+| clip-08-craft-review | review | draft | `content/clips/clip-08-dien-thoai-up-ban/final/craft-review.md` | Craft review clip-08 |
 | clip-08.fact-lock | research | locked | `content/clips/clip-08-dien-thoai-up-ban/final/fact-lock.md` | clip-08 fact lock |
 | clip-08.feedback | feedback | living | `content/clips/clip-08-dien-thoai-up-ban/final/feedback.md` | clip-08 — góp ý của Hiệp (nguyên văn) |
 | clip-08.review | review | draft | `content/clips/clip-08-dien-thoai-up-ban/final/review.md` | Review clip-08 · script-v2-draft vs a-c05 (vòng 5) |
 | clip-08.script-final | script | ready | `content/clips/clip-08-dien-thoai-up-ban/final/script-final.md` | Clip 08 v1: điện thoại úp bàn vẫn ăn sự tập trung |
 | clip-08.script-v2-draft | draft | draft | `content/clips/clip-08-dien-thoai-up-ban/final/script-v2-draft.md` | clip-08 v2 — Top 1 (M3) |
+| clip-08-treatment | treatment | draft | `content/clips/clip-08-dien-thoai-up-ban/final/treatment.md` | Treatment clip-08 «Điện thoại úp bàn» |
 | clip-08.trend-signals | research | draft | `content/clips/clip-08-dien-thoai-up-ban/final/trend-signals.md` | clip-08 trend signals |
 | clip-08.voice-ab | note | ready | `content/clips/clip-08-dien-thoai-up-ban/final/voice-ab-notes.md` | clip-08 voice A/B |
 | clip-09.gate0 | brief | draft | `content/clips/clip-09-value-first-scaffold/final/gate0-brief.md` | clip-09 — Gate 0 (Value-First) |
