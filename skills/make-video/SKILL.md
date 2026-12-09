@@ -6,7 +6,7 @@ description: >-
   intake to post package that keeps every clip consistent with rules/video-rules.md:
   read sources → script → humanizer → check-rules → review gate 1 → render → check-rules
   --final → review gate 2 → log decisions. Edits go to the spec, never a regenerate.
-version: "3.0.0"
+version: "3.1.0"
 metadata:
   author: OneUp Studio
   tags:
@@ -25,7 +25,7 @@ Run the full @hi.oneup comic+motion clip workflow from intake through review gat
 - Mục tiêu 60–180 s; clip cô đọng 60–119 s nằm trong mục tiêu. Giới hạn cứng: tổng **< 300 s** gồm end card, nghỉ, chuyển cảnh (đúng 300 s là fail). Khung gọn mặc định `ONEUP-CORE-ARC` ~60–90 s: đủ ý thì dừng, không kéo dài, không bóp cụt chất kể chuyện. Không quota chữ, không tăng tốc giọng.
 - **Trước Chốt** = chỉ text: Script Draft + Bảng khung mạch + ý Hình / Caption EN / nhấn dạng chữ. Thời lượng chỉ là ƯỚC theo nhịp đọc tự nhiên; kiểm «đọc to nghe một lần» vẫn là NOT TESTED nếu chưa thật sự làm trên đúng lời đó. **Không** sinh ảnh, TTS, still, render hay đăng trước Chốt (L-098); đặc biệt đừng chạy `build-final.py --stage plans` vì nó có thể gọi voice. Lúc duyệt lời gửi script + kế hoạch cảnh/motion dạng text.
 - **Value Density + Gate 1 hai cột (Value-First):** trước Pure-Voice chốt 3 dòng Reframe / Takeaway Artifact / Visual–Verbal Counterpoint (`docs/prompts/writer-hi-oneup.md`). Mid-Video Bridge Beat 2→3→5: cấm mở học thuật, bắt câu hỏi tự vấn rồi mới số liệu. Gate 1 duyệt bảng `Lời | Hình & Motion` (preset gợi ý trong `spec-compile.py` VISUAL_PRESETS) cùng lúc — không chờ storyboard mới thấy hình nhạt.
-- **Sau Chốt** = viết `final/storyboard.yaml` (~80 dòng) → `spec-compile.py` → `build-final.py --preview` (540p + contact sheet) → sau duyệt preview mới `build-final.py` full 1080p60 + 720p (§2P). Mọi luật sản xuất sau Chốt giữ nguyên (`DL-094`).
+- **Sau Chốt** = viết `final/treatment.md` (§2Q, text) → viết `final/storyboard.yaml` (~80 dòng) → `spec-compile.py` → `build-final.py --preview` (540p + contact sheet) → sau duyệt preview mới `build-final.py` full 1080p60 + 720p (§2P). Mọi luật sản xuất sau Chốt giữ nguyên (`DL-094`).
 
 Repo: `oneup-studio` (local checkout; chạy mọi lệnh từ gốc repo `git rev-parse --show-toplevel`; toolchain `$ONEUP_TOOLS_DIR`, mặc định `~/oneup-tools/`, qua `pipeline/paths.py`).
 Active checklist rút gọn: `rules/ACTIVE-CHECKLIST.md`. Draft QA gộp 1 lệnh: `python3 pipeline/scripts/check-rules.py --draft <script.md>`.
@@ -87,6 +87,15 @@ Ngay ở bước này chốt **1 câu hỏi trung tâm duy nhất** («clip này
 2. `python3 pipeline/scripts/audio-precheck.py <draft.md>` (hơi dài > 32 âm tiết không dấu ngắt; mở beat lặp; `HOOK_LONG` b01 > 22 · `SLOW_ENTRY` b01+b02 > 65 · `BEAT_BLOAT` beat > 45 âm tiết; `FLAT_CADENCE` ≥ 4 câu liền đều độ dài · `MISSING_VULNERABILITY_DIP` nửa đầu thiếu nhịp chùng đồng cảm; xuất `VOICE_REF_MAP` ánh xạ sẵn beat → `thai-son-v2/serious/happy`; `--audition-hook` chỉ khi Hiệp muốn nghe thử).
 3. **BẮT BUỘC** chạy Reviewer độc lập trong subagent mới, **khác model với người viết** (§4b; nếu dùng Đấu trường 3 kịch bản `script-arena.py`, chạy `script-arena.py score --dir <clip>/archive/arena` rồi giao Reviewer ở chế độ **Tournament Judge** chọn **Top 1 + 1 Á quân khác màu cảm xúc**). Xác nhận `python3 pipeline/scripts/check-rules.py --review <draft.md>` PASS (0 `HARD_FAILS`, `review.md` khớp `script_hash`, `final/feedback.md` tồn tại và `feedback_seen` bằng số góp ý) trước khi gửi Hiệp. Tối đa 2 vòng review; vẫn CẦN SỬA thì gửi Hiệp kèm các điểm còn mở thay vì lặp.
 Sau khi Hiệp Chốt: viết `final/storyboard.yaml` từ đúng lời đã duyệt (cùng lời ⇒ cùng `script_hash`, review còn hiệu lực) → biên dịch `spec.json` → §2P.
+
+## 2Q. SAU CHỐT, TRƯỚC storyboard: Creative Craft Pass (`DL-096`; skills `video-shotcraft` + `lemo-opuscar`)
+Mục đích: hình và nhịp không còn là «preset điền chỗ trống». Vẫn chỉ text + đọc thẻ: **không** sinh ảnh/voice/render (L-098). Không dừng chờ Hiệp trừ khi ông muốn xem trước. Viết `final/treatment.md` (front-matter `id, type, status, updated, tags`, ~1 trang), rồi mới viết `storyboard.yaml` và lấy `visual`/`fx` từ đó:
+1. **Benchmark:** chọn 1–2 tác phẩm chuẩn cho đúng chủ đề này; ghi *học gì* / *không lấy gì* (không chép nhân vật, cảnh, nhạc, logo).
+2. **Ba cấu trúc hình ứng viên** cho cùng lời đã Chốt (khác cách dựng: một vật xuyên suốt · trước/sau · đếm tăng dần…), chọn một, một câu vì sao. Ý đầu tiên nghĩ ra thường là cliché của preset: nếu trùng thì phải thắng hai ý còn lại mới giữ.
+3. **Đỉnh và hơi thở:** một *native move* (khoảnh khắc chỉ chất liệu motion/comic làm được) ở Aha Peak; một cú giữ ≥1 s ở câu cần nhớ (`R1`); ≥2 quãng gần-im trước Aha/Catharsis dùng nhịp nghỉ có sẵn của giọng, không chèn âm; có đoạn nhanh, đoạn chậm và một hơi thở. Nhịp mặc định chậm đi một nấc (`R3`).
+4. **Thẻ shot cho từng beat motion** (`skills/video-shotcraft`): `thẻ → beat → vì sao`, một thủ pháp chỉ làm nhân vật chính một lần cả clip. Không chọn thẻ dựa nét vẽ tay (doodle gate, L-050). Dùng STYLE của `lemo-opuscar` chỉ khi qua bộ lọc thương hiệu và giấy phép (xem `skills/lemo-opuscar`). Port theo `resources/refs/video-shotcraft/INTEGRATION.md`; token màu/chữ luôn là của OneUp.
+5. **Câu âm thanh** (bổ sung rule-50/51/52): một đỉnh *chuẩn bị → chạm → dư* ở Aha, các beat còn lại một âm khớp một động tác; ghi cùng bảng hiệu ứng rule-52.
+Output: `final/treatment.md`. `check-assets.py` phải PASS.
 
 ## 2P. SAU CHỐT: `storyboard.yaml` → `spec-compile` → preview → full (`DL-094`, `DL-073`, `DL-086`)
 Từ đây mới sinh voice, hình, render. Luồng v3.0 (giảm ~75% file AI phải viết sau Gate 1):
@@ -226,7 +235,9 @@ python3 pipeline/scripts/build-final.py <clip>/final/spec.json --stage assemble 
 ffmpeg -i <clip>/final/out/<id>.mp4 -vf "fps=1/2,scale=216:384,tile=8x4:padding=6:color=0x111111" -frames:v 1 <clip>/final/contact-sheet.png
 python3 pipeline/scripts/check-rules.py <clip>/ --final --stt --out <clip>/final/check-rules.txt
 python3 pipeline/scripts/gate2-qa.py <clip>/   # multimodal Gate 2 QA (skills/video-qa) → <clip>/final/gate2-qa-report.md
+python3 pipeline/scripts/onset-check.py <clip>/final/out/<id>.mp4 --expect <giây SFX theo kế hoạch> --fps 60   # SFX thật vs kế hoạch (librosa, mục tiêu ≤3 frame); thêm --silences 0.4 để thấy các quãng gần-im
 ```
+**Creative review (`DL-096`):** sau preview (và sau bản full nếu đổi nhiều), chạy review độc lập theo `skills/video-shotcraft` (mục «Review độc lập»): subagent mới, model khác người dựng, không kèm lý do dựng → `final/craft-review.md` (`Rn ✓/✗` kèm beat/frame). Sửa hết một lượt rồi kiểm lại một lần; đây là tầng sáng tạo, không thay `gate2-qa.py`. `onset-check.py` chưa được hiệu chỉnh trên clip thật: lần đầu chạy ghi lại độ lệch hệ thống rồi mới dùng làm ngưỡng.
 Look at full-size frames of every beat at least 2 rounds (rule-34): text inside safe area, nothing clipped, captions not covering faces, highlight on the right word, logo present. Fix in spec/template, add a `revisions` row, rebuild.
 
 **Cover (rule 54, DL-046).** At the script stage, put `cover` props into `spec.json`. Use template A (`video-engine/src/composition/Cover.tsx`), with these fields:

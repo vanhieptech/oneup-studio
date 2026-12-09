@@ -28,6 +28,8 @@ Mọi lệnh trong skill chạy từ gốc repo (`cd "$(git rev-parse --show-top
 | `motionmaxxing` | `skills/motionmaxxing → resources/refs/motionmaxxing/` | Hướng dẫn craft motion graphics + ease đo sẵn (Apache-2.0). Symlink tới clone local: thiếu clone thì skill này không đọc được. | port Remotion ở `video-engine/src/composition/motionmaxxing/` |
 | `social-poster` | `skills/social-poster/` | Hiệp gửi link và muốn nháp bài X/LinkedIn. Chỉ soạn nháp, không tự đăng. | `ego-browser` / fetch |
 | `video-qa` | `skills/video-qa/` | Gate 2: QA video 720p đã render (luật 34). | `pipeline/scripts/gate2-qa.py` → `agy` (Antigravity CLI) hoặc `gemini` CLI |
+| `video-shotcraft` | `skills/video-shotcraft/` | Creative Craft Pass (make-video §2Q): chọn/port thẻ shot cho beat motion, luật thẩm mỹ R/Q/S/P đã lọc cho kênh, review sáng tạo Gate 2 bằng subagent khác model. Upstream Apache-2.0, tập con ở `resources/refs/video-shotcraft/`. | clone đầy đủ gitignored `resources/refs/video-shotcraft-full/` (demo TSX), `pipeline/scripts/onset-check.py` (librosa venv `LIBROSA_PYTHON`), Agent tool |
+| `lemo-opuscar` | `skills/lemo-opuscar/` | Tham chiếu đạo diễn (DIRECTOR.md) và STYLE.md cho hướng hình explainer. Tài liệu CC-BY-NC-4.0: chỉ đọc, không chép, không cài plugin. | clone thưa gitignored `resources/refs/lemo-opuscar/` |
 
 ## Skill kênh @vanhiep.tech (đọc `channels/vanhiep-tech/AGENTS.md` trước)
 

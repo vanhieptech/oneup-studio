@@ -2289,6 +2289,13 @@
    "title": "talking-head-recut"
   },
   {
+   "id": "skill.lemo-opuscar",
+   "type": "skill",
+   "status": "active",
+   "path": "skills/lemo-opuscar/SKILL.md",
+   "title": "lemo-opuscar"
+  },
+  {
    "id": "skill.make-video",
    "type": "skill",
    "status": "active",
@@ -2329,6 +2336,13 @@
    "status": "active",
    "path": "skills/video-qa/SKILL.md",
    "title": "video-qa"
+  },
+  {
+   "id": "skill.video-shotcraft",
+   "type": "skill",
+   "status": "active",
+   "path": "skills/video-shotcraft/SKILL.md",
+   "title": "video-shotcraft"
   },
   {
    "id": "template.clip-teardown",

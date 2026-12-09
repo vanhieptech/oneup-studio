@@ -71,6 +71,11 @@ ASR_PYTHON = _first_existing(
     (TOOLS_DIR / "f5-venv/bin/python", TOOLS_DIR / "asr-venv/bin/python"),
     sys.executable,
 )
+LIBROSA_PYTHON = _first_existing(
+    ("LIBROSA_PYTHON",),
+    (TOOLS_DIR / "librosa-venv/bin/python",),
+    "",
+)  # audio analysis (onset-check.py); venv: uv venv --python python3.12 ~/oneup-tools/librosa-venv && uv pip install --python ~/oneup-tools/librosa-venv/bin/python librosa
 def tools_env(key):
     """Read one `export KEY=value` from ~/oneup-tools/env.sh (outside git) when it is not already in the environment.
     Used for secrets such as APIFY_TOKEN, which must never be written into the repo."""
@@ -164,5 +169,5 @@ SHARED_NAMES = {"logo.svg", "thai-son.wav", "my-duyen.wav"}
 PROMPTS = DOCS / "prompts"; REFERENCES = RESEARCH / "references"; PUBLISHED = ROOT / "content/published"; SCRIPT_TEMPLATE = ROOT / "templates/script.md"
 FM_REQUIRED = ("title", "date", "type", "tags", "status", "source")
 FM_STATUS = {"draft", "ready", "published"}
-FM_EXEMPT = ("CLAUDE.md", "GEMINI.md", "skills/", "video-engine/", "templates/hyperframes-base/", "docs/legacy-box/", "resources/refs/awesome-ai-motion/", "resources/refs/transitions.dev/", "resources/refs/motionmaxxing/", "resources/refs/anidoodle/", "brand/omi-exports/", "channels/vanhiep-tech/skills/")
+FM_EXEMPT = ("CLAUDE.md", "GEMINI.md", "skills/", "video-engine/", "templates/hyperframes-base/", "docs/legacy-box/", "resources/refs/awesome-ai-motion/", "resources/refs/transitions.dev/", "resources/refs/motionmaxxing/", "resources/refs/anidoodle/", "resources/refs/video-shotcraft/", "brand/omi-exports/", "channels/vanhiep-tech/skills/")
 FM_STRICT_STATUS = ("docs/prompts/", "research/references/", "content/published/", "templates/script.md")

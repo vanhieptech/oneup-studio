@@ -301,12 +301,14 @@ tags: [index, retrieval]
 | skill.remotion-to-hyperframes | skill | active | `skills/hyperframes/remotion-to-hyperframes/SKILL.md` | remotion-to-hyperframes |
 | skill.slideshow | skill | active | `skills/hyperframes/slideshow/SKILL.md` | slideshow |
 | skill.talking-head-recut | skill | active | `skills/hyperframes/talking-head-recut/SKILL.md` | talking-head-recut |
+| skill.lemo-opuscar | skill | active | `skills/lemo-opuscar/SKILL.md` | lemo-opuscar |
 | skill.make-video | skill | active | `skills/make-video/SKILL.md` | make-video |
 | skill.motion-picks-per-script | skill | active | `skills/motion-picks-per-script/SKILL.md` | motion-picks-per-script |
 | skill.script-polish | skill | active | `skills/script-polish/SKILL.md` | script-polish |
 | skill.social-poster | skill | active | `skills/social-poster/SKILL.md` | social-poster |
 | skill.trend-digest | skill | active | `skills/trend-digest/SKILL.md` | trend-digest |
 | skill.video-qa | skill | active | `skills/video-qa/SKILL.md` | video-qa |
+| skill.video-shotcraft | skill | active | `skills/video-shotcraft/SKILL.md` | video-shotcraft |
 | template.clip-teardown | template | ready | `templates/clip-teardown.md` | Viral DNA Card: <tên ngắn> (`<creator>-<tiktok id>`) |
 | clip-01.post | post-package | sẵn sàng đăng sau khi Hiệp xác nhận mục [CẦN HIỆP XÁC NHẬN] trong script-final.md | `templates/post-package.md` | Gói đăng TikTok: <clip-NN "<tên>"> |
 | clip-NN.script-final | script | draft | `templates/script.md` | <Clip NN vX: tiêu đề> |

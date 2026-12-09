@@ -63,3 +63,7 @@ content/**/*.mov
 content/**/voice-only-*.wav
 content/samples/lab/motion-100/preview/fonts/
 research/trends/.cache/
+
+# external clones (heavy / non-commercial docs), see resources/refs/README.md
+resources/refs/video-shotcraft-full/
+resources/refs/lemo-opuscar/
