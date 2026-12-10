@@ -1,3 +1,14 @@
+---
+title: "Prosody đo thật — clip-08-final (voice c08vn1)"
+date: 2026-12-10
+id: clip-08.prosody-measure
+type: doc
+tags: [clip-08, prosody]
+status: ready
+updated: 2026-12-10
+source: "oneup-studio · prosody-check.py measure trên giọng c08vn1"
+---
+
 # Prosody đo thật — clip-08-final (voice c08vn1)
 
 Nghỉ = đoạn lặng dài nhất (năng lượng) giữa hai từ khớp; giữa câu/beat = khoảng lặng thật giữa hai file giọng theo timing.json. Lên giọng = trung vị F0 từ cuối so với phần trước (semitone).

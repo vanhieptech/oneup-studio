@@ -39,6 +39,7 @@ tags: [index, retrieval]
 | clip-08.feedback | feedback | living | `content/clips/clip-08-dien-thoai-up-ban/final/feedback.md` | clip-08 — góp ý của Hiệp (nguyên văn) |
 | clip-08.post-checklist | checklist | draft | `content/clips/clip-08-dien-thoai-up-ban/final/post-checklist.md` | Checklist đăng clip-08 |
 | clip-08.post | post-package | nháp, chờ Hiệp duyệt chữ | `content/clips/clip-08-dien-thoai-up-ban/final/post.md` | Gói đăng TikTok: clip-08 "điện thoại úp bàn" |
+| clip-08.prosody-measure | doc | ready | `content/clips/clip-08-dien-thoai-up-ban/final/prosody-measure.md` | Prosody đo thật — clip-08-final (voice c08vn1) |
 | clip-08.review | review | draft | `content/clips/clip-08-dien-thoai-up-ban/final/review.md` | Review clip-08 · script-v2-draft vs a-c05 (vòng 5) |
 | clip-08.script-final | script | ready | `content/clips/clip-08-dien-thoai-up-ban/final/script-final.md` | Clip 08 v1: điện thoại úp bàn vẫn ăn sự tập trung |
 | clip-08.script-v2-draft | draft | draft | `content/clips/clip-08-dien-thoai-up-ban/final/script-v2-draft.md` | clip-08 v2 — Top 1 (M3) |
