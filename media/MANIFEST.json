@@ -686,5 +686,15 @@
   "size": 5793266,
   "sha256": "8b25614d8cd2124b049febf0dbb872308905bd456385df60ec2a1e8ceb8fcbc2",
   "source": "content/clips/clip-06-bong-hoa-chua-no/final/out/clip-06-final.mp4 (scale 720)"
+ },
+ {
+  "path": "media/clips/clip-08-dien-thoai-up-ban/clip-08-final.mp4",
+  "size": 42982668,
+  "sha256": "e4b4c8718529a365c0bb11d314c962b23e106c225feb93941429ab6fc8eafef6"
+ },
+ {
+  "path": "media/clips/clip-08-dien-thoai-up-ban/clip-08-final-720.mp4",
+  "size": 11931473,
+  "sha256": "151f5d1379f87c93dde52517910a81109f11526e5ddadfe8130316dcaf79e5ca"
  }
 ]

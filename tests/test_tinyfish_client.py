@@ -32,7 +32,9 @@ class TinyFish(unittest.TestCase):
         # ego_fallback=False: prove TinyFish path alone returns [] when binary missing (DL-083 ego is optional).
         with mock.patch.object(tf.P, "TINYFISH_BIN", "/nope/tinyfish"):
             self.assertEqual(tf.search("x", ego_fallback=False), [])
-            self.assertEqual(tf.tiktok_discover(["x"]), [])
+            import ego_crawl  # tiktok_discover keeps the default ego fallback: stub it so the test stays offline
+            with mock.patch.object(ego_crawl, "available", lambda: False):
+                self.assertEqual(tf.tiktok_discover(["x"]), [])
 
     def test_nonzero_exit_returns_empty(self):
         with mock.patch.object(tf.P, "TINYFISH_BIN", self.exe), mock.patch.object(subprocess, "run", fake_run({}, code=1)):

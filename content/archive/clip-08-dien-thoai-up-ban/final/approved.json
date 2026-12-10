@@ -1,0 +1,17 @@
+{
+ "clip": "clip-08-dien-thoai-up-ban",
+ "status": "archived",
+ "approved": "duyệt",
+ "approved_by": "Hiệp",
+ "approved_at": "2026-12-10T00:12+07:00",
+ "note": "Gate 2 duyệt v2 hình (DL-097, 69.9s, -14.1 LUFS); giọng VieNeu c08vn1. Hiệp chấp nhận 3 lỗi check-rules về giọng (L-070 nhịp nghỉ, L-025 STT <0.8) khi archive, không tạo lại giọng.",
+ "title": "ÚP MÁY XUỐNG → CÒN LIẾC?",
+ "post": "final/post.md",
+ "cover": "final/cover.png",
+ "video_full": "media/clips/clip-08-dien-thoai-up-ban/clip-08-final.mp4",
+ "video_720": "media/clips/clip-08-dien-thoai-up-ban/clip-08-final-720.mp4",
+ "approved_words": [
+  "Approve v2",
+  "Accept, archive it"
+ ]
+}

@@ -167,110 +167,6 @@
    "title": "Script short (45–90s) — `vht-YYYYMMDD-<slug>`"
   },
   {
-   "id": "clip-08-dien-thoai-up-ban",
-   "type": "clip",
-   "status": "draft",
-   "updated": "2026-11-28",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/README.md",
-   "title": "Clip 08 — Điện thoại úp bàn"
-  },
-  {
-   "id": "clip-08-craft-review",
-   "type": "review",
-   "status": "draft",
-   "updated": "2026-12-09",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/craft-review.md",
-   "title": "Craft review clip-08"
-  },
-  {
-   "id": "clip-08.fact-lock",
-   "type": "research",
-   "status": "locked",
-   "updated": "2026-11-28",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/fact-lock.md",
-   "title": "clip-08 fact lock"
-  },
-  {
-   "id": "clip-08.feedback",
-   "type": "feedback",
-   "status": "living",
-   "updated": "2026-11-28",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/feedback.md",
-   "title": "clip-08 — góp ý của Hiệp (nguyên văn)"
-  },
-  {
-   "id": "clip-08.post-checklist",
-   "type": "checklist",
-   "status": "draft",
-   "updated": "2026-12-10",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/post-checklist.md",
-   "title": "Checklist đăng clip-08"
-  },
-  {
-   "id": "clip-08.post",
-   "type": "post-package",
-   "status": "nháp, chờ Hiệp duyệt chữ",
-   "updated": "2026-12-10",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/post.md",
-   "title": "Gói đăng TikTok: clip-08 \"điện thoại úp bàn\""
-  },
-  {
-   "id": "clip-08.prosody-measure",
-   "type": "doc",
-   "status": "ready",
-   "updated": "2026-12-10",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/prosody-measure.md",
-   "title": "Prosody đo thật — clip-08-final (voice c08vn1)"
-  },
-  {
-   "id": "clip-08.review",
-   "type": "review",
-   "status": "draft",
-   "updated": "2026-11-28",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/review.md",
-   "title": "Review clip-08 · script-v2-draft vs a-c05 (vòng 5)"
-  },
-  {
-   "id": "clip-08.script-final",
-   "type": "script",
-   "status": "ready",
-   "updated": "2026-11-28",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/script-final.md",
-   "title": "Clip 08 v1: điện thoại úp bàn vẫn ăn sự tập trung"
-  },
-  {
-   "id": "clip-08.script-v2-draft",
-   "type": "draft",
-   "status": "draft",
-   "updated": "2026-11-28",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/script-v2-draft.md",
-   "title": "clip-08 v2 — Top 1 (M3)"
-  },
-  {
-   "id": "clip-08-treatment",
-   "type": "treatment",
-   "status": "implemented-v2",
-   "updated": "2026-12-09",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/treatment.md",
-   "title": "Treatment clip-08 «Điện thoại úp bàn»"
-  },
-  {
-   "id": "clip-08.trend-signals",
-   "type": "research",
-   "status": "draft",
-   "updated": "2026-11-28",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/trend-signals.md",
-   "title": "clip-08 trend signals"
-  },
-  {
-   "id": "clip-08.voice-ab",
-   "type": "note",
-   "status": "ready",
-   "updated": "2026-11-29",
-   "path": "content/clips/clip-08-dien-thoai-up-ban/final/voice-ab-notes.md",
-   "title": "clip-08 voice A/B"
-  },
-  {
    "id": "clip-09.gate0",
    "type": "brief",
    "status": "draft",
@@ -2764,16 +2660,6 @@
    "theme": null,
    "files": [
     "archive"
-   ]
-  },
-  {
-   "id": "clip-08",
-   "path": "content/clips/clip-08-dien-thoai-up-ban",
-   "theme": null,
-   "files": [
-    "README.md",
-    "archive",
-    "final"
    ]
   },
   {

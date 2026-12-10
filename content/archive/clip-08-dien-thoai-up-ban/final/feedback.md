@@ -26,3 +26,6 @@ Mỗi góp ý một dòng, ghi trước khi sửa (make-video §8). Reviewer §4
 
 ## 2026-12-10 Gate 2 v2
 Hiệp: «Approve v2» (DL-097). Chưa có gói đăng (post.md, cover, checklist) nên chưa chuyển archive (rule-66).
+
+## 2026-12-10 Archive
+Hiệp: «Accept, archive it». Chấp nhận 3 lỗi check-rules về giọng (L-070 nhịp nghỉ 9 chỗ, không có prosody plan; L-025 STT <0.8 ở 6 câu), không tạo lại giọng. Chuyển sang `content/archive/` (rule-66).

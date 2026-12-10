@@ -1,0 +1,1 @@
+skip: /Users/macbook/work/oneup-studio/content/archive/clip-08-dien-thoai-up-ban/final/spec.json is archived (rule-66); check-assets verifies its post package

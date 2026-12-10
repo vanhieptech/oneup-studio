@@ -33,19 +33,6 @@ tags: [index, retrieval]
 | skill.make-layer | skill | active | `channels/vanhiep-tech/skills/make-layer/SKILL.md` | make-layer |
 | skill.shorts-cutter | skill | active | `channels/vanhiep-tech/skills/shorts-cutter/SKILL.md` | shorts-cutter |
 | template-vht-script-short | template | draft | `channels/vanhiep-tech/templates/script-short.md` | Script short (45–90s) — `vht-YYYYMMDD-<slug>` |
-| clip-08-dien-thoai-up-ban | clip | draft | `content/clips/clip-08-dien-thoai-up-ban/README.md` | Clip 08 — Điện thoại úp bàn |
-| clip-08-craft-review | review | draft | `content/clips/clip-08-dien-thoai-up-ban/final/craft-review.md` | Craft review clip-08 |
-| clip-08.fact-lock | research | locked | `content/clips/clip-08-dien-thoai-up-ban/final/fact-lock.md` | clip-08 fact lock |
-| clip-08.feedback | feedback | living | `content/clips/clip-08-dien-thoai-up-ban/final/feedback.md` | clip-08 — góp ý của Hiệp (nguyên văn) |
-| clip-08.post-checklist | checklist | draft | `content/clips/clip-08-dien-thoai-up-ban/final/post-checklist.md` | Checklist đăng clip-08 |
-| clip-08.post | post-package | nháp, chờ Hiệp duyệt chữ | `content/clips/clip-08-dien-thoai-up-ban/final/post.md` | Gói đăng TikTok: clip-08 "điện thoại úp bàn" |
-| clip-08.prosody-measure | doc | ready | `content/clips/clip-08-dien-thoai-up-ban/final/prosody-measure.md` | Prosody đo thật — clip-08-final (voice c08vn1) |
-| clip-08.review | review | draft | `content/clips/clip-08-dien-thoai-up-ban/final/review.md` | Review clip-08 · script-v2-draft vs a-c05 (vòng 5) |
-| clip-08.script-final | script | ready | `content/clips/clip-08-dien-thoai-up-ban/final/script-final.md` | Clip 08 v1: điện thoại úp bàn vẫn ăn sự tập trung |
-| clip-08.script-v2-draft | draft | draft | `content/clips/clip-08-dien-thoai-up-ban/final/script-v2-draft.md` | clip-08 v2 — Top 1 (M3) |
-| clip-08-treatment | treatment | implemented-v2 | `content/clips/clip-08-dien-thoai-up-ban/final/treatment.md` | Treatment clip-08 «Điện thoại úp bàn» |
-| clip-08.trend-signals | research | draft | `content/clips/clip-08-dien-thoai-up-ban/final/trend-signals.md` | clip-08 trend signals |
-| clip-08.voice-ab | note | ready | `content/clips/clip-08-dien-thoai-up-ban/final/voice-ab-notes.md` | clip-08 voice A/B |
 | clip-09.gate0 | brief | draft | `content/clips/clip-09-value-first-scaffold/final/gate0-brief.md` | clip-09 — Gate 0 (Value-First) |
 | idea-bank | plan | active | `content/idea-bank.md` | Idea bank |
 | philosophy-bank | resource | active | `content/philosophy-bank.md` | Philosophy bank: Triết lý sống, Niềm vui Nỗi buồn & Lý tưởng (@hi.oneup) |
@@ -394,7 +381,6 @@ tags: [index, retrieval]
 |---|---|---|---|
 | b-donlientay | None | `content/clips/b-donlientay-01` | archive |
 | b-tietkiem | None | `content/clips/b-tietkiem-01-musk-quy-du-phong` | archive |
-| clip-08 | None | `content/clips/clip-08-dien-thoai-up-ban` | README.md, archive, final |
 | clip-09 | None | `content/clips/clip-09-value-first-scaffold` | final |
 
 ## Assets & tools

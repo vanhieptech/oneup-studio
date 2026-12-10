@@ -13,7 +13,7 @@ tags: [clip-08, post, tiktok, week-2]
 
 ## 1. File video
 ```
-Đường dẫn: content/clips/clip-08-dien-thoai-up-ban/final/out/clip-08-final.mp4 (v2, DL-097)
+Đường dẫn: content/archive/clip-08-dien-thoai-up-ban/final/out/clip-08-final.mp4 (v2, DL-097)
 Thời lượng: 69.9s (đo file, gồm end card) · strict <300s · 1080×1920 (9:16) · 30fps · H.264 + AAC 48 kHz · −14.1 LUFS, peak −1.9 dBTP
 Bản nhẹ: final/out/clip-08-final-720p.mp4
 ```
