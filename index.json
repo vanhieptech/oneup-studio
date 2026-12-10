@@ -199,6 +199,22 @@
    "title": "clip-08 — góp ý của Hiệp (nguyên văn)"
   },
   {
+   "id": "clip-08.post-checklist",
+   "type": "checklist",
+   "status": "draft",
+   "updated": "2026-12-10",
+   "path": "content/clips/clip-08-dien-thoai-up-ban/final/post-checklist.md",
+   "title": "Checklist đăng clip-08"
+  },
+  {
+   "id": "clip-08.post",
+   "type": "post-package",
+   "status": "nháp, chờ Hiệp duyệt chữ",
+   "updated": "2026-12-10",
+   "path": "content/clips/clip-08-dien-thoai-up-ban/final/post.md",
+   "title": "Gói đăng TikTok: clip-08 \"điện thoại úp bàn\""
+  },
+  {
    "id": "clip-08.review",
    "type": "review",
    "status": "draft",

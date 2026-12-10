@@ -1,0 +1,1489 @@
+{
+ "voice_prefix": "c08vn1",
+ "targets": {
+  ",": [
+   0.15,
+   0.25
+  ],
+  ".": [
+   0.35,
+   0.5
+  ],
+  "?": [
+   0.35,
+   0.5
+  ],
+  "!": [
+   0.35,
+   0.5
+  ],
+  ":": [
+   0.2,
+   0.35
+  ],
+  "line": [
+   0.3,
+   0.6
+  ],
+  "beat": [
+   0.4,
+   0.8
+  ]
+ },
+ "limits": {
+  "max": 0.8,
+  "min_period": 0.1,
+  "mid_break": 0.25
+ },
+ "lines": [
+  {
+   "key": "c08vn1-b01",
+   "scene": "b01",
+   "say": "Ai cũng bảo.",
+   "t": 0.12,
+   "dur": 0.78,
+   "stt": "Ai cũng vào.",
+   "boundaries": [
+    {
+     "after": "Ai",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.13,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "⚠ lệch mục tiêu",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 5.66,
+   "stt_sim": 0.67
+  },
+  {
+   "key": "c08vn1-b01mid",
+   "scene": "b01mid",
+   "say": "úp máy xuống là tập trung.",
+   "t": 0.98,
+   "dur": 1.3,
+   "stt": "Mày xuống là tập trung",
+   "boundaries": [
+    {
+     "after": "máy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "xuống",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "là",
+     "punct": "",
+     "pause": 0.05,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "tập",
+     "punct": "",
+     "pause": 0.08,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.29,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "⚠ lệch mục tiêu",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 5.61,
+   "stt_sim": 0.91
+  },
+  {
+   "key": "c08vn1-b01a",
+   "scene": "b01a",
+   "say": "Mình úp rồi, mắt vẫn liếc á.",
+   "t": 2.36,
+   "dur": 2.06,
+   "stt": "Mình úp rồi, manh vẫn lý thế.",
+   "boundaries": [
+    {
+     "after": "Mình",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "úp",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.53,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 5.07,
+   "stt_sim": 0.57
+  },
+  {
+   "key": "c08vn1-b02",
+   "scene": "b02",
+   "say": "Cứ vài giây là mắt lia qua lưng điện thoại, như đang chờ nó rung.",
+   "t": 4.93,
+   "dur": 4.14,
+   "stt": "Cứu vài giây là mắt liêng qua lưng điện thoại, như đang chờ nó rỡi.",
+   "boundaries": [
+    {
+     "after": "vài",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "giây",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "là",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "qua",
+     "punct": "",
+     "pause": 0.01,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "lưng",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "điện",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "thoại",
+     "punct": ",",
+     "pause": 0.45,
+     "target": "0.15-0.25",
+     "status": "✖ phẩy dài hơn chấm (>0.27s)"
+    },
+    {
+     "after": "như",
+     "punct": "",
+     "pause": 0.05,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "đang",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "chờ",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.44,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 4.24,
+   "stt_sim": 0.8
+  },
+  {
+   "key": "c08vn1-b02a",
+   "scene": "b02a",
+   "say": "Viết dở nửa dòng, chữ bay mất.",
+   "t": 9.47,
+   "dur": 2.12,
+   "stt": "viết giờ nửa dòng trữ bay mất.",
+   "boundaries": [
+    {
+     "after": "nửa",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "bay",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.46,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 3.89,
+   "stt_sim": 0.71
+  },
+  {
+   "key": "c08vn1-b02b",
+   "scene": "b02b",
+   "say": "Mình tự trách, chắc mình yếu ý chí quá hà.",
+   "t": 11.99,
+   "dur": 3.16,
+   "stt": "Mình tự trách chắc mình yêu y chí quá hà.",
+   "boundaries": [
+    {
+     "after": "Mình",
+     "punct": "",
+     "pause": 0.05,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "tự",
+     "punct": "",
+     "pause": 0.04,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "trách",
+     "punct": ",",
+     "pause": 0.32,
+     "target": "0.15-0.25",
+     "status": "✖ phẩy dài hơn chấm (>0.27s)"
+    },
+    {
+     "after": "chắc",
+     "punct": "",
+     "pause": 0.07,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "mình",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "yếu",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "ý",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "chí",
+     "punct": "",
+     "pause": 0.05,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "quá",
+     "punct": "",
+     "pause": 0.03,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 1.02,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "⚠ lệch mục tiêu",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 4.42,
+   "stt_sim": 1.0
+  },
+  {
+   "key": "c08vn1-b03",
+   "scene": "b03",
+   "say": "Mà mình có bấm đâu. Máy úp im.",
+   "t": 15.85,
+   "dur": 2.38,
+   "stt": "Mà mình có bấm đau. Mày úp im.",
+   "boundaries": [
+    {
+     "after": "Mà",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "mình",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "có",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "bấm",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "đâu",
+     "punct": ".",
+     "pause": 0.54,
+     "target": "0.35-0.5",
+     "status": "ok"
+    },
+    {
+     "after": "Máy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "úp",
+     "punct": "",
+     "pause": 0.07,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.54,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 5.0,
+   "stt_sim": 1.0
+  },
+  {
+   "key": "c08vn1-b03a",
+   "scene": "b03a",
+   "say": "Vậy cái vụ xao nhãng này tại ý chí thiệt hông, hay tại máy còn nằm ngay trước mặt?",
+   "t": 18.63,
+   "dur": 5.48,
+   "stt": "Vậy cái vụ xào nhãn này tại ý chí tiệt hông hay tại máy còn nằm ngay trước mặt?",
+   "boundaries": [
+    {
+     "after": "Vậy",
+     "punct": "",
+     "pause": 0.03,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "cái",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "vụ",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "này",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "tại",
+     "punct": "",
+     "pause": 0.07,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "ý",
+     "punct": "",
+     "pause": 0.03,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "hông",
+     "punct": ",",
+     "pause": 0.32,
+     "target": "0.15-0.25",
+     "status": "✖ phẩy dài hơn chấm (>0.27s)"
+    },
+    {
+     "after": "hay",
+     "punct": "",
+     "pause": 0.16,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "tại",
+     "punct": "",
+     "pause": 0.04,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "máy",
+     "punct": "",
+     "pause": 0.01,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "còn",
+     "punct": "",
+     "pause": 0.03,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "nằm",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "ngay",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "trước",
+     "punct": "",
+     "pause": 0.01,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.81,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": 1.82,
+   "rise_status": "ok",
+   "emphasis": [],
+   "syll_per_s": 4.23,
+   "stt_sim": 0.89
+  },
+  {
+   "key": "c08vn1-b04",
+   "scene": "b04",
+   "say": "Có người thử đúng vụ máy nằm trước mặt rồi.",
+   "t": 24.81,
+   "dur": 2.18,
+   "stt": "Có người thử đúng vụ máy nằm trước mặt rồi.",
+   "boundaries": [
+    {
+     "after": "Có",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "người",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "thử",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "đúng",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "vụ",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "máy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "nằm",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "trước",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "mặt",
+     "punct": "",
+     "pause": 0.05,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.44,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 5.13,
+   "stt_sim": 1.0
+  },
+  {
+   "key": "c08vn1-b04a",
+   "scene": "b04a",
+   "say": "Nhóm Oát năm 2017 làm 2 thí nghiệm.",
+   "t": 27.39,
+   "dur": 3.06,
+   "stt": "nhóm Quad năm 2017 làm 2 thí nghiệp.",
+   "boundaries": [
+    {
+     "after": "năm",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "2017",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "làm",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "2",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.51,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 2.79,
+   "stt_sim": 0.75
+  },
+  {
+   "key": "c08vn1-b04b",
+   "scene": "b04b",
+   "say": "Máy trên bàn thì người ta nhớ bài tệ hơn lúc máy nằm phòng khác.",
+   "t": 30.85,
+   "dur": 3.02,
+   "stt": "Máy trên bàn hiện được ta nhớ bài tệ hơn lúc mấy năm phòng khác.",
+   "boundaries": [
+    {
+     "after": "Máy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "trên",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "ta",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "nhớ",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "bài",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "tệ",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "hơn",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "lúc",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "máy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "nằm",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "phòng",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 1.5,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "✖ >0.8s",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 5.3,
+   "stt_sim": 0.87
+  },
+  {
+   "key": "c08vn1-b05",
+   "scene": "b05",
+   "say": "Họ còn thử tắt nguồn: không đổi gì. Chỗ để máy mới làm kết quả khác đi.",
+   "t": 35.32,
+   "dur": 5.06,
+   "stt": "Họ còn thứ tắt nguồn không đổi gì. Chỗ để may mới làm kết quả khác đi.",
+   "boundaries": [
+    {
+     "after": "Họ",
+     "punct": "",
+     "pause": 0.01,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "còn",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "thử",
+     "punct": "",
+     "pause": 0.03,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "tắt",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "nguồn",
+     "punct": ":",
+     "pause": 0.19,
+     "target": "0.2-0.35",
+     "status": "ok"
+    },
+    {
+     "after": "không",
+     "punct": "",
+     "pause": 0.12,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "đổi",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "gì",
+     "punct": ".",
+     "pause": 0.8,
+     "target": "0.35-0.5",
+     "status": "⚠ lệch mục tiêu"
+    },
+    {
+     "after": "Chỗ",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "để",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "máy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "mới",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "làm",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "kết",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "quả",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "khác",
+     "punct": "",
+     "pause": 0.01,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 1.29,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "✖ >0.8s",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 4.59,
+   "stt_sim": 1.0
+  },
+  {
+   "key": "c08vn1-b05a",
+   "scene": "b05a",
+   "say": "Mình đoán úp xuống chỉ giấu màn hình thôi, máy vẫn nằm đó.",
+   "t": 41.63,
+   "dur": 4.2,
+   "stt": "Vình đoán úp xuống chỉ giống màn hình thôi, máy vẫn nằm đó.",
+   "boundaries": [
+    {
+     "after": "đoán",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "úp",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "xuống",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "màn",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "hình",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "thôi",
+     "punct": ",",
+     "pause": 0.37,
+     "target": "0.15-0.25",
+     "status": "✖ phẩy dài hơn chấm (>0.27s)"
+    },
+    {
+     "after": "máy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "vẫn",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "nằm",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.77,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 3.72,
+   "stt_sim": 0.85
+  },
+  {
+   "key": "c08vn1-b06",
+   "scene": "b06",
+   "say": "Nghe vậy mình đỡ tự trách ý chí hẳn.",
+   "t": 46.53,
+   "dur": 1.92,
+   "stt": "Nghe vậy mình đó tự trách y trí hẳn.",
+   "boundaries": [
+    {
+     "after": "Nghe",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "vậy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "mình",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "đỡ",
+     "punct": "",
+     "pause": 0.03,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "tự",
+     "punct": "",
+     "pause": 0.01,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "trách",
+     "punct": "",
+     "pause": 0.01,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.86,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 5.45,
+   "stt_sim": 0.89
+  },
+  {
+   "key": "c08vn1-b06a",
+   "scene": "b06a",
+   "say": "Tối nay mình cắm sạc máy ngoài phòng luôn. Bàn trống trơn, hết chỗ để liếc.",
+   "t": 48.85,
+   "dur": 4.9,
+   "stt": "Tối nay mình cảm xác máy ngoài phòng luôn và chống chân hết chỗ để liếc.",
+   "boundaries": [
+    {
+     "after": "Tối",
+     "punct": "",
+     "pause": 0.12,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "nay",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "mình",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "máy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "ngoài",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "phòng",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "hết",
+     "punct": "",
+     "pause": 0.17,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "chỗ",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "để",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 1.28,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "✖ >0.8s",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 4.34,
+   "stt_sim": 0.75
+  },
+  {
+   "key": "c08vn1-b06b",
+   "scene": "b06b",
+   "say": "Mai ngồi viết cũng để máy ngoài đó.",
+   "t": 54.9,
+   "dur": 1.8,
+   "stt": "Mai ngồi viết cũng để mày ngoài đó.",
+   "boundaries": [
+    {
+     "after": "Mai",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "ngồi",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "viết",
+     "punct": "",
+     "pause": 0.04,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "cũng",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "để",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "máy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "ngoài",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.82,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 4.88,
+   "stt_sim": 1.0
+  },
+  {
+   "key": "c08vn1-b07",
+   "scene": "b07",
+   "say": "Mình để ngoài vậy thôi, mỗi chỗ ngồi một kiểu.",
+   "t": 57.4,
+   "dur": 2.72,
+   "stt": "Nên để ngoài vậy thôi, mỗi chỗ ngồi một kiểu.",
+   "boundaries": [
+    {
+     "after": "để",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "ngoài",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "vậy",
+     "punct": "",
+     "pause": 0.02,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "thôi",
+     "punct": ",",
+     "pause": 0.37,
+     "target": "0.15-0.25",
+     "status": "✖ phẩy dài hơn chấm (>0.27s)"
+    },
+    {
+     "after": "mỗi",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "chỗ",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "ngồi",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "một",
+     "punct": "",
+     "pause": 0.06,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.45,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 4.83,
+   "stt_sim": 0.9
+  },
+  {
+   "key": "c08vn1-b07a",
+   "scene": "b07a",
+   "say": "Có ai úp máy rồi mắt vẫn liếc giống mình hông?",
+   "t": 60.52,
+   "dur": 2.24,
+   "stt": "Có ai ụp máy rồi mắt vẫn liếc giống mình hông?",
+   "boundaries": [
+    {
+     "after": "Có",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "ai",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "úp",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "máy",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "rồi",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "mắt",
+     "punct": "",
+     "pause": 0.04,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "vẫn",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "liếc",
+     "punct": "",
+     "pause": 0.01,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "giống",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "mình",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": 0.43,
+   "gap_kind": "beat",
+   "gap_target": [
+    0.4,
+    0.8
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": -0.4,
+   "rise_status": "✖ không lên giọng",
+   "emphasis": [],
+   "syll_per_s": 5.39,
+   "stt_sim": 1.0
+  },
+  {
+   "key": "c08vn1-b07b",
+   "scene": "b07b",
+   "say": "Này bạn gỡ vụ liếc máy đó sao, comment kể mình nghe với nha.",
+   "t": 63.16,
+   "dur": 3.38,
+   "stt": "Bạn gửi khúc lít đỏ sau, comment kể mình nghe với nha.",
+   "boundaries": [
+    {
+     "after": "comment",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "kể",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "mình",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "nghe",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    },
+    {
+     "after": "với",
+     "punct": "",
+     "pause": 0.0,
+     "target": "<0.25",
+     "status": "ok"
+    }
+   ],
+   "gap_after": null,
+   "gap_kind": "line",
+   "gap_target": [
+    0.3,
+    0.6
+   ],
+   "plan_mark": null,
+   "gap_status": "ok",
+   "question_rise_st": null,
+   "rise_status": null,
+   "emphasis": [],
+   "syll_per_s": 5.05,
+   "stt_sim": 0.62
+  }
+ ],
+ "flags": [
+  "c08vn1-b02: sau «thoại,» nghỉ 0.45s (✖ phẩy dài hơn chấm (>0.27s))",
+  "c08vn1-b02b: sau «trách,» nghỉ 0.32s (✖ phẩy dài hơn chấm (>0.27s))",
+  "c08vn1-b03a: sau «hông,» nghỉ 0.32s (✖ phẩy dài hơn chấm (>0.27s))",
+  "c08vn1-b04b→c08vn1-b05: nghỉ 1.5s (✖ >0.8s)",
+  "c08vn1-b05→c08vn1-b05a: nghỉ 1.29s (✖ >0.8s)",
+  "c08vn1-b05a: sau «thôi,» nghỉ 0.37s (✖ phẩy dài hơn chấm (>0.27s))",
+  "c08vn1-b06a→c08vn1-b06b: nghỉ 1.28s (✖ >0.8s)",
+  "c08vn1-b07: sau «thôi,» nghỉ 0.37s (✖ phẩy dài hơn chấm (>0.27s))",
+  "c08vn1-b07a: câu hỏi cuối -0.4 st (✖ không lên giọng)"
+ ]
+}

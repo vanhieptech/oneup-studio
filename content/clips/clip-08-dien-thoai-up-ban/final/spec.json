@@ -81,8 +81,20 @@
   "fact_lock": "Ward 2017 hai thí nghiệm; máy trên bàn → nhớ bài tệ hơn máy phòng khác; tắt nguồn không đổi; chỗ để máy mới đổi. Cấm IQ/%/não bị rút/Stothart.",
   "callbacks": [],
   "cover": {
-    "title": "Úp máy xuống",
-    "subtitle": "vẫn liếc?"
+    "direction": "a",
+    "theme": "dark",
+    "series": "Giữ tập trung",
+    "ep": 8,
+    "hero": [
+      "ÚP MÁY XUỐNG",
+      "CÒN LIẾC?"
+    ],
+    "accent": 1,
+    "strike": 0,
+    "expression": "confused",
+    "action": "reacting",
+    "emote": "?",
+    "tilt": -4
   },
   "structure": {
     "hook": [

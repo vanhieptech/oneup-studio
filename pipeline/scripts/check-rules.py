@@ -1590,7 +1590,9 @@ def main():
         if voiced:
             (ok if "AI-generated content" in pt else err)("rule-46", "post.md: TikTok 'AI-generated content' toggle")
             (ok if "giọng AI" in pt else err)("rule-46", "post.md: AI-voice disclosure line in caption")
-            if "giọng AI" in pt: (ok if "F5-TTS" in pt else err)("rule-46", "post.md: disclosure names the engine (F5-TTS, DL-035)")
+            if "giọng AI" in pt:  # engine actually used (DL-035 F5 · DL-092/093 VieNeu default)
+                eng = "VieNeu-TTS" if str(spec.get("voice_engine", "")).lower().startswith("vieneu") else "F5-TTS"
+                (ok if eng in pt else err)("rule-46", f"post.md: disclosure names the engine ({eng})")
         (ok if "#" in pt else warn)("rule-32", "post.md hashtags")
     else: (err if final else warn)("rule-32", "post.md missing")
     # rule-45 plans validate
